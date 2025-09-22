@@ -6,6 +6,10 @@ export interface Verse {
     transliteration?: string;
     commentary?: string;
   }
+  export interface RamcharitmanasVerse{
+    verse_number:number;
+    content:string;
+  }
   
   export interface Chapter {
     chapter_number: number;
@@ -14,9 +18,22 @@ export interface Verse {
     verses: Verse[];
   }
   
+  export interface RamcharitmanasChapter{
+    chapter_number:number;
+    title: string;
+    verses:RamcharitmanasVerse[];
+  }
+  
   export interface ScriptureModule {
     all(): Chapter[];
     chapter(num: number): Chapter | undefined;
     verse(chapterNum: number, verseNum: number): Verse | undefined;
     search(query: string): Verse[];
+  }
+
+  export interface RamcharitmanasModule {
+    all(): RamcharitmanasChapter[];
+    chapter(num: number): RamcharitmanasChapter | undefined;
+    verse(chapterNum: number, verseNum: number): RamcharitmanasVerse | undefined;
+    search(query: string): RamcharitmanasVerse[];
   }

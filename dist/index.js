@@ -1,7 +1,5 @@
-// Export types
 export * from './type.js';
-// Export Bhagavad Gita module
 export { BhagavadGita, getAllChapters, getChapter, getVerse, searchVerses } from './gita/index.js';
-// Default export for convenience
+export { default as ramcharitmanas, all as getAllRamcharitmanasChapters, chapter as getRamcharitmanasChapter, verse as getRamcharitmanasVerse, search as searchRamcharitmanasVerses } from './ramcharitmanas/index.js';
 export { BhagavadGita as default } from './gita/index.js';
 //# sourceMappingURL=index.js.map
