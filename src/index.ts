@@ -1,19 +1,29 @@
 export * from './type.js';
 
 export { 
-  BhagavadGita,
-  getAllChapters,
-  getChapter,
-  getVerse,
-  searchVerses
+  default as BhagavadGita,
+  all as getAllBhagavadGitaChapters,
+  chapter as getBhagavadGitaChapter,
+  verse as getBhagavadGitaVerse,
+  search as searchBhagavadGitaVerses
 } from './gita/index.js';
 
 export { 
-  default as ramcharitmanas,
+  default as Ramcharitmanas,
   all as getAllRamcharitmanasChapters,
   chapter as getRamcharitmanasChapter,
   verse as getRamcharitmanasVerse,
   search as searchRamcharitmanasVerses
 } from './ramcharitmanas/index.js';
 
-export { BhagavadGita as default } from './gita/index.js';
+// // Legacy exports for backward compatibility
+// export { 
+//   default as ramcharitmanas,
+//   all as getAllChapters,
+//   chapter as getChapter,
+//   verse as getVerse,
+//   search as searchVerses
+// } from './gita/index.js';
+
+// Default export (Bhagavad Gita for backward compatibility)
+// export { default } from './gita/index.js';

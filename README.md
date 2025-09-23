@@ -1,13 +1,14 @@
-# Sacred Texts
+# Divine Books
 
-A comprehensive JavaScript/TypeScript library providing access to sacred texts including the Bhagavad Gita with Sanskrit, Hindi, and English translations.
+A comprehensive JavaScript/TypeScript library providing access to sacred texts including the Bhagavad Gita  with Sanskrit, Hindi, and English translations and Ramcharitmanas.
 
 ## Features
 
 - 📖 Complete Bhagavad Gita with all 18 chapters and 700 verses
+- 📜 Complete Ramcharitmanas with all 7 Kands (chapters)
 - 🌐 Multi-language support (Sanskrit, Hindi, English, Transliteration)
 - 🔍 Text search functionality across all verses
-- 📝 Commentary and detailed explanations
+- 📝 Commentary and detailed explanations for Bhagavad Gita
 - 💪 Full TypeScript support
 - 🚀 Zero dependencies
 - 📦 ES Module support
@@ -15,7 +16,7 @@ A comprehensive JavaScript/TypeScript library providing access to sacred texts i
 ## Installation
 
 ```bash
-npm install sacred-texts
+npm install divine-books
 ```
 
 ## Usage
@@ -23,65 +24,65 @@ npm install sacred-texts
 ### Import the library
 
 ```javascript
-// ES6 imports
-import { BhagavadGita, getChapter, getVerse, searchVerses } from 'sacred-texts';
+// ES6 imports for specific texts
+import { BhagavadGita, Ramcharitmanas } from 'divine-books';
 
-// Or default import
-import BhagavadGita from 'sacred-texts';
+// Or import specific functions
+import { 
+  getAllBhagavadGitaChapter, 
+  getBhagavadGitaVerse,
+  getRamcharitmanasChapter,
+  getRamcharitmanasVerse 
+} from 'divine-books';
+
 ```
 
-### Get all chapters
+### Bhagavad Gita Usage
 
 ```javascript
-import { getAllChapters } from 'sacred-texts';
+import { BhagavadGita, getAllBhagavadGitaChapters } from 'divine-books';
 
-const chapters = getAllChapters();
+// Get all chapters
+const chapters = getAllBhagavadGitaChapters();
 console.log(chapters.length); // 18
 console.log(chapters[0].title); // "Arjuna Vishada Yoga"
-```
 
-### Get a specific chapter
-
-```javascript
-import { getChapter } from 'sacred-texts';
-
-const chapter1 = getChapter(1);
+// Get a specific chapter
+const chapter1 = BhagavadGita.chapter(1);
 console.log(chapter1.title); // "Arjuna Vishada Yoga"
-console.log(chapter1.verses.length); // Number of verses in chapter 1
-```
 
-### Get a specific verse
-
-```javascript
-import { getVerse } from 'sacred-texts';
-
-const verse = getVerse(2, 47); // Chapter 2, Verse 47
+// Get a specific verse
+const verse = BhagavadGita.verse(2, 47); // Chapter 2, Verse 47
 console.log(verse.english); // English translation
 console.log(verse.sanskrit); // Sanskrit text
 console.log(verse.hindi); // Hindi translation
-```
 
-### Search verses
-
-```javascript
-import { searchVerses } from 'sacred-texts';
-
-const results = searchVerses('dharma');
+// Search verses
+const results = BhagavadGita.search('dharma');
 console.log(results.length);
 ```
 
-### Using the main module
+### Ramcharitmanas Usage
 
 ```javascript
-import { BhagavadGita } from 'sacred-texts';
+import { getAllRamcharitmanasChapters } from 'divine-books';
 
-const allChapters = BhagavadGita.all();
+// Get all chapters (Kands)
+const kands = getAllRamcharitmanasChapters();
+console.log(kands.length); // 7
+console.log(kands[0].title); // "Balkand"
 
-const chapter = BhagavadGita.chapter(1);
+// Get a specific chapter
+const balkand = Ramcharitmanas.chapter(1);
+console.log(balkand.title); // "Balkand"
 
-const verse = BhagavadGita.verse(2, 47);
+// Get a specific verse
+const verse = Ramcharitmanas.verse(1, 1.1); // First Kand, First verse
+console.log(verse.content); // Hindi content
 
-const searchResults = BhagavadGita.search('Krishna');
+// Search verses
+const results = Ramcharitmanas.search('राम');
+console.log(results.length);
 ```
 
 ## TypeScript Support
@@ -89,15 +90,26 @@ const searchResults = BhagavadGita.search('Krishna');
 The library includes full TypeScript definitions:
 
 ```typescript
-import { Chapter, Verse, ScriptureModule } from 'sacred-texts';
+import { 
+  Chapter, 
+  Verse, 
+  ScriptureModule,
+  RamcharitmanasChapter,
+  RamcharitmanasVerse 
+} from 'divine-books';
 
-const chapter: Chapter = getChapter(1);
-const verse: Verse = getVerse(1, 1);
+// Bhagavad Gita types
+const chapter: Chapter = getBhagavadGitaChapter(1);
+const verse: Verse = getBhagavadGitaVerse(1, 1);
+
+// Ramcharitmanas types
+const kand: RamcharitmanasChapter = getRamcharitmanasChapter(1);
+const ramVerse: RamcharitmanasVerse = getRamcharitmanasVerse(1, 1.1);
 ```
 
-## Data Structure
+## Data Structures
 
-### Verse
+### Bhagavad Gita Verse
 
 ```typescript
 interface Verse {
@@ -110,7 +122,7 @@ interface Verse {
 }
 ```
 
-### Chapter
+### Bhagavad Gita Chapter
 
 ```typescript
 interface Chapter {
@@ -121,14 +133,33 @@ interface Chapter {
 }
 ```
 
+### Ramcharitmanas Verse
+
+```typescript
+interface RamcharitmanasVerse {
+  verse_number: number;
+  content: string;
+}
+```
+
+### Ramcharitmanas Chapter
+
+```typescript
+interface RamcharitmanasChapter {
+  chapter_number: number;
+  title: string;
+  verses: RamcharitmanasVerse[];
+}
+```
+
 ## Examples
 
-### Display a random verse
+### Random Bhagavad Gita verse
 
 ```javascript
-import { getAllChapters } from 'sacred-texts';
+import { BhagavadGita } from 'divine-books';
 
-const chapters = getAllChapters();
+const chapters = BhagavadGita.all();
 const randomChapter = chapters[Math.floor(Math.random() * chapters.length)];
 const randomVerse = randomChapter.verses[Math.floor(Math.random() * randomChapter.verses.length)];
 
@@ -136,16 +167,40 @@ console.log(`Chapter ${randomChapter.chapter_number}, Verse ${randomVerse.verse_
 console.log(randomVerse.english);
 ```
 
-### Search and display results
+### Random Ramcharitmanas verse
 
 ```javascript
-import { searchVerses } from 'sacred-texts';
+import { Ramcharitmanas } from 'divine-books';
 
-const results = searchVerses('duty');
-results.forEach(verse => {
-  console.log(`Verse ${verse.verse_number}: ${verse.english}`);
-});
+const kands = Ramcharitmanas.all();
+const randomKand = kands[Math.floor(Math.random() * kands.length)];
+const randomVerse = randomKand.verses[Math.floor(Math.random() * randomKand.verses.length)];
+
+console.log(`${randomKand.title}, Verse ${randomVerse.verse_number}`);
+console.log(randomVerse.content);
 ```
+
+### Search functionality
+
+```javascript
+import { BhagavadGita, Ramcharitmanas } from 'divine-books';
+
+// Search Bhagavad Gita
+const gitaResults = BhagavadGita.search('duty');
+console.log(`Found ${gitaResults.length} verses about duty in Bhagavad Gita`);
+
+// Search Ramcharitmanas
+const ramResults = Ramcharitmanas.search('राम');
+console.log(`Found ${ramResults.length} verses mentioning राम in Ramcharitmanas`);
+```
+
+## Note
+
+Ramcharitmansa verses 
+eg:1.1 , 3.20 , 6,18
+
+BhagvadGita verses
+eg: 1,34,46
 
 ## License
 
@@ -157,7 +212,9 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## Roadmap
 
-- [ ] Add more sacred texts (Upanishads, Ramayana, etc.)
+- [x] ~~Add Ramcharitmanas~~ ✅ Complete
+- [ ] Add more sacred texts (Upanishads, Vedas, etc.)
 - [ ] Add audio pronunciation support
 - [ ] Add verse-by-verse analysis
 - [ ] Add cross-references between verses
+- [ ] Add multilingual search support

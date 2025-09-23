@@ -1,57 +1,83 @@
-import { readFileSync } from 'fs';
-import { dirname, join } from 'path';
-import { fileURLToPath } from 'url';
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-const loadChapterData = () => {
-    const chapters = [];
-    for (let i = 1; i <= 18; i++) {
-        try {
-            const filePath = join(__dirname, 'Data', `chapter-${i}.json`);
-            const fileContent = readFileSync(filePath, 'utf-8');
-            const chapterData = JSON.parse(fileContent);
-            chapters.push(chapterData);
-        }
-        catch (error) {
-            console.error(`Error loading chapter ${i}:`, error);
-        }
-    }
-    return chapters.sort((a, b) => a.chapter_number - b.chapter_number);
-};
-const chapters = loadChapterData();
-export const BhagavadGita = {
-    all() {
-        return chapters;
-    },
-    chapter(num) {
-        return chapters.find(chapter => chapter.chapter_number === num);
-    },
-    verse(chapterNum, verseNum) {
-        const chapter = this.chapter(chapterNum);
-        if (!chapter)
-            return undefined;
-        return chapter.verses.find(verse => verse.verse_number === verseNum);
-    },
-    search(query) {
-        const searchTerm = query.toLowerCase();
-        const results = [];
-        for (const chapter of chapters) {
-            for (const verse of chapter.verses) {
-                if (verse.english.toLowerCase().includes(searchTerm) ||
-                    verse.hindi?.toLowerCase().includes(searchTerm) ||
-                    verse.sanskrit?.toLowerCase().includes(searchTerm) ||
-                    verse.transliteration?.toLowerCase().includes(searchTerm) ||
-                    verse.commentary?.toLowerCase().includes(searchTerm)) {
-                    results.push(verse);
-                }
+import chapter1Data from './Data/chapter-1.json' with { type: 'json' };
+import chapter2Data from './Data/chapter-2.json' with { type: 'json' };
+import chapter3Data from './Data/chapter-3.json' with { type: 'json' };
+import chapter4Data from './Data/chapter-4.json' with { type: 'json' };
+import chapter5Data from './Data/chapter-5.json' with { type: 'json' };
+import chapter6Data from './Data/chapter-6.json' with { type: 'json' };
+import chapter7Data from './Data/chapter-7.json' with { type: 'json' };
+import chapter8Data from './Data/chapter-8.json' with { type: 'json' };
+import chapter9Data from './Data/chapter-9.json' with { type: 'json' };
+import chapter10Data from './Data/chapter-10.json' with { type: 'json' };
+import chapter11Data from './Data/chapter-11.json' with { type: 'json' };
+import chapter12Data from './Data/chapter-12.json' with { type: 'json' };
+import chapter13Data from './Data/chapter-13.json' with { type: 'json' };
+import chapter14Data from './Data/chapter-14.json' with { type: 'json' };
+import chapter15Data from './Data/chapter-15.json' with { type: 'json' };
+import chapter16Data from './Data/chapter-16.json' with { type: 'json' };
+import chapter17Data from './Data/chapter-17.json' with { type: 'json' };
+import chapter18Data from './Data/chapter-18.json' with { type: 'json' };
+function ChapterData(chapterData) {
+    return {
+        chapter_number: chapterData.chapter_number,
+        title: chapterData.title || chapterData.chapter_name,
+        summary: chapterData.summary,
+        verses: chapterData.verses
+    };
+}
+const chapters = [
+    ChapterData(chapter1Data),
+    ChapterData(chapter2Data),
+    ChapterData(chapter3Data),
+    ChapterData(chapter4Data),
+    ChapterData(chapter5Data),
+    ChapterData(chapter6Data),
+    ChapterData(chapter7Data),
+    ChapterData(chapter8Data),
+    ChapterData(chapter9Data),
+    ChapterData(chapter10Data),
+    ChapterData(chapter11Data),
+    ChapterData(chapter12Data),
+    ChapterData(chapter13Data),
+    ChapterData(chapter14Data),
+    ChapterData(chapter15Data),
+    ChapterData(chapter16Data),
+    ChapterData(chapter17Data),
+    ChapterData(chapter18Data)
+].sort((a, b) => a.chapter_number - b.chapter_number);
+function all() {
+    return chapters;
+}
+function chapter(num) {
+    return chapters.find(chapter => chapter.chapter_number === num);
+}
+function verse(chapterNum, verseNum) {
+    const ch = chapter(chapterNum);
+    if (!ch)
+        return undefined;
+    return ch.verses.find(verse => verse.verse_number === verseNum);
+}
+function search(query) {
+    const searchTerm = query.toLowerCase();
+    const results = [];
+    for (const ch of chapters) {
+        for (const v of ch.verses) {
+            if (v.english.toLowerCase().includes(searchTerm) ||
+                v.hindi?.toLowerCase().includes(searchTerm) ||
+                v.sanskrit?.toLowerCase().includes(searchTerm) ||
+                v.transliteration?.toLowerCase().includes(searchTerm) ||
+                v.commentary?.toLowerCase().includes(searchTerm)) {
+                results.push(v);
             }
         }
-        return results;
     }
+    return results;
+}
+const BhagavadGita = {
+    all,
+    chapter,
+    verse,
+    search
 };
-export const getAllChapters = () => BhagavadGita.all();
-export const getChapter = (num) => BhagavadGita.chapter(num);
-export const getVerse = (chapterNum, verseNum) => BhagavadGita.verse(chapterNum, verseNum);
-export const searchVerses = (query) => BhagavadGita.search(query);
 export default BhagavadGita;
+export { all, chapter, verse, search };
 //# sourceMappingURL=index.js.map
