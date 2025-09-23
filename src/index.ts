@@ -1,4 +1,4 @@
-export * from './type.js';
+export * from './type';
 
 export { 
   default as BhagavadGita,
@@ -6,7 +6,7 @@ export {
   chapter as getBhagavadGitaChapter,
   verse as getBhagavadGitaVerse,
   search as searchBhagavadGitaVerses
-} from './gita/index.js';
+} from './gita/index';
 
 export { 
   default as Ramcharitmanas,
@@ -14,16 +14,14 @@ export {
   chapter as getRamcharitmanasChapter,
   verse as getRamcharitmanasVerse,
   search as searchRamcharitmanasVerses
-} from './ramcharitmanas/index.js';
+} from './ramcharitmanas/index';
 
-// // Legacy exports for backward compatibility
-// export { 
-//   default as ramcharitmanas,
-//   all as getAllChapters,
-//   chapter as getChapter,
-//   verse as getVerse,
-//   search as searchVerses
-// } from './gita/index.js';
-
-// Default export (Bhagavad Gita for backward compatibility)
-// export { default } from './gita/index.js';
+export { 
+  default as Mahabharata,
+  all as getAllMahabharataParvas,
+  parva as getMahabharataParva,
+  parvaByName as getMahabharataParvaByName,
+  section as getMahabharataSection,
+  sectionByName as getMahabharataSectionByName,
+  search as searchMahabharataSections
+} from './mahabharata/index';

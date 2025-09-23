@@ -1,4 +1,4 @@
-import { Chapter, Verse, ScriptureModule } from '../type.js';
+import { Chapter, Verse, ScriptureModule } from '../type';
 declare function all(): Chapter[];
 declare function chapter(num: number): Chapter | undefined;
 declare function verse(chapterNum: number, verseNum: number): Verse | undefined;

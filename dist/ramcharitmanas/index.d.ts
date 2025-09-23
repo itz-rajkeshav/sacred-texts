@@ -1,4 +1,4 @@
-import { RamcharitmanasModule, RamcharitmanasChapter, RamcharitmanasVerse } from '../type.js';
+import { RamcharitmanasModule, RamcharitmanasChapter, RamcharitmanasVerse } from '../type';
 declare function all(): RamcharitmanasChapter[];
 declare function chapter(num: number): RamcharitmanasChapter | undefined;
 declare function verse(chapterNum: number, verseNum: number): RamcharitmanasVerse | undefined;

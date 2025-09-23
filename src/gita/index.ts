@@ -1,23 +1,23 @@
-import { Chapter, Verse, ScriptureModule } from '../type.js';
+import { Chapter, Verse, ScriptureModule } from '../type';
 
-import chapter1Data from './Data/chapter-1.json' with { type: 'json' };
-import chapter2Data from './Data/chapter-2.json' with { type: 'json' };
-import chapter3Data from './Data/chapter-3.json' with { type: 'json' };
-import chapter4Data from './Data/chapter-4.json' with { type: 'json' };
-import chapter5Data from './Data/chapter-5.json' with { type: 'json' };
-import chapter6Data from './Data/chapter-6.json' with { type: 'json' };
-import chapter7Data from './Data/chapter-7.json' with { type: 'json' };
-import chapter8Data from './Data/chapter-8.json' with { type: 'json' };
-import chapter9Data from './Data/chapter-9.json' with { type: 'json' };
-import chapter10Data from './Data/chapter-10.json' with { type: 'json' };
-import chapter11Data from './Data/chapter-11.json' with { type: 'json' };
-import chapter12Data from './Data/chapter-12.json' with { type: 'json' };
-import chapter13Data from './Data/chapter-13.json' with { type: 'json' };
-import chapter14Data from './Data/chapter-14.json' with { type: 'json' };
-import chapter15Data from './Data/chapter-15.json' with { type: 'json' };
-import chapter16Data from './Data/chapter-16.json' with { type: 'json' };
-import chapter17Data from './Data/chapter-17.json' with { type: 'json' };
-import chapter18Data from './Data/chapter-18.json' with { type: 'json' };
+import chapter1Data from './Data/chapter-1.json';
+import chapter2Data from './Data/chapter-2.json';
+import chapter3Data from './Data/chapter-3.json';
+import chapter4Data from './Data/chapter-4.json';
+import chapter5Data from './Data/chapter-5.json';
+import chapter6Data from './Data/chapter-6.json';
+import chapter7Data from './Data/chapter-7.json';
+import chapter8Data from './Data/chapter-8.json';
+import chapter9Data from './Data/chapter-9.json';
+import chapter10Data from './Data/chapter-10.json';
+import chapter11Data from './Data/chapter-11.json';
+import chapter12Data from './Data/chapter-12.json';
+import chapter13Data from './Data/chapter-13.json';
+import chapter14Data from './Data/chapter-14.json';
+import chapter15Data from './Data/chapter-15.json';
+import chapter16Data from './Data/chapter-16.json';
+import chapter17Data from './Data/chapter-17.json';
+import chapter18Data from './Data/chapter-18.json';
 
 function ChapterData(chapterData: any): Chapter {
   return {

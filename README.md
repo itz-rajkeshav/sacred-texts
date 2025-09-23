@@ -1,117 +1,118 @@
-# Divine Books
+# 📚 Divine Books
 
-A comprehensive JavaScript/TypeScript library providing access to sacred texts including the Bhagavad Gita  with Sanskrit, Hindi, and English translations and Ramcharitmanas.
+> A comprehensive JavaScript/TypeScript library providing access to sacred Hindu texts with multi-language support and powerful search capabilities.
 
-## Features
+[![npm version](https://img.shields.io/npm/v/divine-books.svg)](https://www.npmjs.com/package/divine-books)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue.svg)](https://www.typescriptlang.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-green.svg)](https://www.npmjs.com/package/divine-books)
 
-- 📖 Complete Bhagavad Gita with all 18 chapters and 700 verses
-- 📜 Complete Ramcharitmanas with all 7 Kands (chapters)
-- 🌐 Multi-language support (Sanskrit, Hindi, English, Transliteration)
-- 🔍 Text search functionality across all verses
-- 📝 Commentary and detailed explanations for Bhagavad Gita
-- 💪 Full TypeScript support
-- 🚀 Zero dependencies
-- 📦 ES Module support
+---
 
-## Installation
+## ✨ Features
+
+| Feature | Description |
+|---------|-------------|
+| 📖 **Bhagavad Gita** | Complete text with all 18 chapters and 700 verses |
+| 📜 **Ramcharitmanas** | Full text with all 7 Kands (chapters) |
+| 🏛️ **Mahabharat** | All 18 parvas (books) with complete English translations |
+| 🌐 **Multi-language** | Sanskrit, Hindi, English, and Transliteration support |
+| 🔍 **Text Search** | Powerful search functionality across all verses |
+| 📝 **Commentary** | Detailed explanations for Bhagavad Gita verses |
+| 💪 **TypeScript** | Full TypeScript support with complete type definitions |
+| 🚀 **Zero Dependencies** | Lightweight with no external dependencies |
+| 📦 **Dual Format** | Supports both CommonJS and ES Modules |
+
+---
+
+## 🚀 Quick Start
+
+### Installation
 
 ```bash
 npm install divine-books
 ```
 
-## Usage
+> **📦 Module Format**: This package uses CommonJS format for maximum compatibility with Node.js, Webpack, Vite, and other bundlers. Both CommonJS (`require`) and ES6 (`import`) syntax are shown in examples below.
 
-### Import the library
+### Basic Usage
 
 ```javascript
-// ES6 imports for specific texts
-import { BhagavadGita, Ramcharitmanas } from 'divine-books';
+// ES6 Modules (if your bundler supports it)
+import { BhagavadGita, Ramcharitmanas, Mahabharata } from 'divine-books';
 
-// Or import specific functions
-import { 
-  getAllBhagavadGitaChapter, 
-  getBhagavadGitaVerse,
-  getRamcharitmanasChapter,
-  getRamcharitmanasVerse 
-} from 'divine-books';
+// CommonJS (Node.js, most bundlers)
+const { BhagavadGita, Ramcharitmanas, Mahabharata } = require('divine-books');
 
+// Get a verse from Bhagavad Gita
+const verse = BhagavadGita.verse(2, 47);
+console.log(verse.english);
+
+// Get a chapter from Ramcharitmanas
+const balkand = Ramcharitmanas.chapter(1);
+console.log(balkand.title); // "Balkand"
+
+// Search across Mahabharat
+const results = Mahabharata.search('Krishna');
+console.log(`Found ${results.length} references to Krishna`);
 ```
 
-### Bhagavad Gita Usage
+---
+
+## 📖 Bhagavad Gita
+
+### Import Methods
 
 ```javascript
-import { BhagavadGita, getAllBhagavadGitaChapters } from 'divine-books';
+// ES6 Modules
+import { BhagavadGita, getAllBhagavadGitaChapters, getBhagavadGitaVerse } from 'divine-books';
 
-// Get all chapters
+// CommonJS
+const { BhagavadGita, getAllBhagavadGitaChapters, getBhagavadGitaVerse } = require('divine-books');
+```
+
+### Usage Examples
+
+```javascript
+// Get all 18 chapters
 const chapters = getAllBhagavadGitaChapters();
 console.log(chapters.length); // 18
 console.log(chapters[0].title); // "Arjuna Vishada Yoga"
 
-// Get a specific chapter
-const chapter1 = BhagavadGita.chapter(1);
-console.log(chapter1.title); // "Arjuna Vishada Yoga"
+// Get specific chapter
+const chapter2 = BhagavadGita.chapter(2);
+console.log(chapter2.title); // "Sankhya Yoga"
 
-// Get a specific verse
-const verse = BhagavadGita.verse(2, 47); // Chapter 2, Verse 47
-console.log(verse.english); // English translation
-console.log(verse.sanskrit); // Sanskrit text
-console.log(verse.hindi); // Hindi translation
+// Get specific verse (Chapter, Verse)
+const famousVerse = BhagavadGita.verse(2, 47);
+console.log(famousVerse.sanskrit);     // Sanskrit text
+console.log(famousVerse.hindi);        // Hindi translation
+console.log(famousVerse.english);      // English translation
+console.log(famousVerse.transliteration); // Roman transliteration
+console.log(famousVerse.commentary);   // Detailed commentary
 
-// Search verses
-const results = BhagavadGita.search('dharma');
-console.log(results.length);
+// Search functionality
+const dharmaVerses = BhagavadGita.search('dharma');
+console.log(`Found ${dharmaVerses.length} verses about dharma`);
+
+// Random verse generator
+const allChapters = BhagavadGita.all();
+const randomChapter = allChapters[Math.floor(Math.random() * allChapters.length)];
+const randomVerse = randomChapter.verses[Math.floor(Math.random() * randomChapter.verses.length)];
+console.log(`Chapter ${randomChapter.chapter_number}, Verse ${randomVerse.verse_number}`);
+console.log(randomVerse.english);
 ```
 
-### Ramcharitmanas Usage
-
-```javascript
-import { getAllRamcharitmanasChapters } from 'divine-books';
-
-// Get all chapters (Kands)
-const kands = getAllRamcharitmanasChapters();
-console.log(kands.length); // 7
-console.log(kands[0].title); // "Balkand"
-
-// Get a specific chapter
-const balkand = Ramcharitmanas.chapter(1);
-console.log(balkand.title); // "Balkand"
-
-// Get a specific verse
-const verse = Ramcharitmanas.verse(1, 1.1); // First Kand, First verse
-console.log(verse.content); // Hindi content
-
-// Search verses
-const results = Ramcharitmanas.search('राम');
-console.log(results.length);
-```
-
-## TypeScript Support
-
-The library includes full TypeScript definitions:
+### Data Structure
 
 ```typescript
-import { 
-  Chapter, 
-  Verse, 
-  ScriptureModule,
-  RamcharitmanasChapter,
-  RamcharitmanasVerse 
-} from 'divine-books';
+interface Chapter {
+  chapter_number: number;
+  title: string;
+  summary?: string;
+  verses: Verse[];
+}
 
-// Bhagavad Gita types
-const chapter: Chapter = getBhagavadGitaChapter(1);
-const verse: Verse = getBhagavadGitaVerse(1, 1);
-
-// Ramcharitmanas types
-const kand: RamcharitmanasChapter = getRamcharitmanasChapter(1);
-const ramVerse: RamcharitmanasVerse = getRamcharitmanasVerse(1, 1.1);
-```
-
-## Data Structures
-
-### Bhagavad Gita Verse
-
-```typescript
 interface Verse {
   verse_number: number;
   sanskrit?: string;
@@ -122,27 +123,51 @@ interface Verse {
 }
 ```
 
-### Bhagavad Gita Chapter
+**Verse Format**: `BhagavadGita.verse(chapter, verse)` → Examples: `1`, `34`, `46`
 
-```typescript
-interface Chapter {
-  chapter_number: number;
-  title: string;
-  summary?: string;
-  verses: Verse[];
-}
+---
+
+## 📜 Ramcharitmanas
+
+### Import Methods
+
+```javascript
+// ES6 Modules
+import { Ramcharitmanas, getAllRamcharitmanasChapters, getRamcharitmanasVerse } from 'divine-books';
+
+// CommonJS
+const { Ramcharitmanas, getAllRamcharitmanasChapters, getRamcharitmanasVerse } = require('divine-books');
 ```
 
-### Ramcharitmanas Verse
+### Usage Examples
 
-```typescript
-interface RamcharitmanasVerse {
-  verse_number: number;
-  content: string;
-}
+```javascript
+// Get all 7 Kands
+const kands = getAllRamcharitmanasChapters();
+console.log(kands.length); // 7
+console.log(kands.map(k => k.title)); 
+// ["Balkand", "Ayodhyakand", "Aranyakand", "Kishkindhakand", "Sundarkand", "Lankakand", "Uttarkand"]
+
+// Get specific Kand
+const sundarkand = Ramcharitmanas.chapter(5);
+console.log(sundarkand.title); // "Sundarkand"
+
+// Get specific verse (Kand, Verse)
+const openingVerse = Ramcharitmanas.verse(1, 1.1);
+console.log(openingVerse.content); // Hindi content
+
+// Search functionality
+const ramReferences = Ramcharitmanas.search('राम');
+console.log(`Found ${ramReferences.length} verses mentioning राम`);
+
+// Random verse
+const randomKand = Ramcharitmanas.all()[Math.floor(Math.random() * 7)];
+const randomVerse = randomKand.verses[Math.floor(Math.random() * randomKand.verses.length)];
+console.log(`${randomKand.title}, Verse ${randomVerse.verse_number}`);
+console.log(randomVerse.content);
 ```
 
-### Ramcharitmanas Chapter
+### Data Structure
 
 ```typescript
 interface RamcharitmanasChapter {
@@ -150,71 +175,282 @@ interface RamcharitmanasChapter {
   title: string;
   verses: RamcharitmanasVerse[];
 }
+
+interface RamcharitmanasVerse {
+  verse_number: number;
+  content: string;
+}
 ```
 
-## Examples
+**Verse Format**: `Ramcharitmanas.verse(kand, verse)` → Examples: `1.1`, `3.20`, `6`, `18`
 
-### Random Bhagavad Gita verse
+---
+
+## 🏛️ Mahabharat
+
+### Import Methods
 
 ```javascript
-import { BhagavadGita } from 'divine-books';
+// ES6 Modules
+import { Mahabharata, getAllMahabharataParvas, getMahabharataParva } from 'divine-books';
 
-const chapters = BhagavadGita.all();
-const randomChapter = chapters[Math.floor(Math.random() * chapters.length)];
-const randomVerse = randomChapter.verses[Math.floor(Math.random() * randomChapter.verses.length)];
-
-console.log(`Chapter ${randomChapter.chapter_number}, Verse ${randomVerse.verse_number}`);
-console.log(randomVerse.english);
+// CommonJS
+const { Mahabharata, getAllMahabharataParvas, getMahabharataParva } = require('divine-books');
 ```
 
-### Random Ramcharitmanas verse
+### Usage Examples
 
 ```javascript
-import { Ramcharitmanas } from 'divine-books';
+// Get all 18 parvas
+const allParvas = Mahabharata.all();
+console.log(`Total parvas: ${allParvas.length}`); // 18
 
-const kands = Ramcharitmanas.all();
-const randomKand = kands[Math.floor(Math.random() * kands.length)];
-const randomVerse = randomKand.verses[Math.floor(Math.random() * randomKand.verses.length)];
+// Get specific parva by number (1-18)
+const adiParva = Mahabharata.parva(1);
+console.log(`${adiParva.parva_name} has ${adiParva.total_sections} sections`);
 
-console.log(`${randomKand.title}, Verse ${randomVerse.verse_number}`);
-console.log(randomVerse.content);
+// Get parva by name (partial matching)
+const bhishmaParva = Mahabharata.parvaByName('Bhishma');
+const sabhaParva = Mahabharata.parvaByName('sabha'); // case-insensitive
+console.log(`Found: ${bhishmaParva.parva_name}`);
+
+// Get specific section
+const section = Mahabharata.section(1, 1); // Adi Parva, Section 1
+console.log(`Section: ${section.title}`);
+console.log(`Content length: ${section.content.length} characters`);
+
+// Get section by parva name
+const sectionByName = Mahabharata.sectionByName('Bhishma', 1);
+console.log(`Section: ${sectionByName.title}`);
+
+// Powerful search
+const krishnaRefs = Mahabharata.search('Krishna');
+const arjunaRefs = Mahabharata.search('Arjuna');
+const dharmaRefs = Mahabharata.search('dharma');
+
+console.log(`Krishna: ${krishnaRefs.length} sections`);
+console.log(`Arjuna: ${arjunaRefs.length} sections`);
+console.log(`Dharma: ${dharmaRefs.length} sections`);
+
+// Display search results
+krishnaRefs.slice(0, 5).forEach(section => {
+  console.log(`- ${section.title} (Section ${section.section_number})`);
+});
 ```
 
-### Search functionality
+### API Reference
+
+| Method | Description | Returns |
+|--------|-------------|---------|
+| `all()` | Get all 18 parvas | `MahabharataParva[]` |
+| `parva(num)` | Get parva by number (1-18) | `MahabharataParva \| undefined` |
+| `parvaByName(name)` | Get parva by name (partial match) | `MahabharataParva \| undefined` |
+| `section(parvaNum, sectionNum)` | Get specific section | `MahabharataSection \| undefined` |
+| `sectionByName(parvaName, sectionNum)` | Get section by parva name | `MahabharataSection \| undefined` |
+| `search(query)` | Search across all content | `MahabharataSection[]` |
+
+### Data Structure
+
+```typescript
+interface MahabharataParva {
+  parva_name: string;
+  total_sections: number;
+  sections: MahabharataSection[];
+}
+
+interface MahabharataSection {
+  section_number: number;
+  title: string;
+  content: string;
+}
+```
+
+**Section Format**: `Mahabharata.section(parva, section)` → Examples: `36`, `121`
+
+---
+
+## 🔍 Advanced Search Examples
 
 ```javascript
-import { BhagavadGita, Ramcharitmanas } from 'divine-books';
+// Multi-text search
+const gitaResults = BhagavadGita.search('duty karma');
+const ramResults = Ramcharitmanas.search('भक्ति');
+const mahabharatResults = Mahabharata.search('dharma righteousness');
 
-// Search Bhagavad Gita
-const gitaResults = BhagavadGita.search('duty');
-console.log(`Found ${gitaResults.length} verses about duty in Bhagavad Gita`);
+// Character analysis
+const krishnaInGita = BhagavadGita.search('Krishna');
+const krishnaInMahabharat = Mahabharata.search('Krishna');
+console.log(`Krishna mentioned ${krishnaInGita.length} times in Gita`);
+console.log(`Krishna mentioned ${krishnaInMahabharat.length} times in Mahabharat`);
 
-// Search Ramcharitmanas
-const ramResults = Ramcharitmanas.search('राम');
-console.log(`Found ${ramResults.length} verses mentioning राम in Ramcharitmanas`);
+// Thematic search
+const dharmaTheme = [
+  ...BhagavadGita.search('dharma'),
+  ...Mahabharata.search('dharma')
+];
+console.log(`Total dharma references: ${dharmaTheme.length}`);
 ```
 
-## Note
+---
 
-Ramcharitmansa verses 
-eg:1.1 , 3.20 , 6,18
+## 💻 TypeScript Support
 
-BhagvadGita verses
-eg: 1,34,46
+```typescript
+// ES6 Modules
+import { 
+  Chapter, 
+  Verse, 
+  RamcharitmanasChapter,
+  RamcharitmanasVerse,
+  MahabharataParva,
+  MahabharataSection
+} from 'divine-books';
 
-## License
+// CommonJS
+const { 
+  Chapter, 
+  Verse, 
+  RamcharitmanasChapter,
+  RamcharitmanasVerse,
+  MahabharataParva,
+  MahabharataSection
+} = require('divine-books');
 
-MIT
+// Strongly typed usage
+const chapter: Chapter | undefined = BhagavadGita.chapter(1);
+const verse: Verse | undefined = BhagavadGita.verse(1, 1);
+const kand: RamcharitmanasChapter | undefined = Ramcharitmanas.chapter(1);
+const parva: MahabharataParva | undefined = Mahabharata.parva(1);
 
-## Contributing
+// Type-safe search results
+const searchResults: Verse[] = BhagavadGita.search('dharma');
+const mahabharatResults: MahabharataSection[] = Mahabharata.search('Krishna');
+```
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+---
 
-## Roadmap
+## 🎯 Practical Examples
 
-- [x] ~~Add Ramcharitmanas~~ ✅ Complete
-- [ ] Add more sacred texts (Upanishads, Vedas, etc.)
-- [ ] Add audio pronunciation support
-- [ ] Add verse-by-verse analysis
-- [ ] Add cross-references between verses
-- [ ] Add multilingual search support
+### Daily Verse Generator
+
+```javascript
+function getDailyVerse() {
+  const today = new Date();
+  const dayOfYear = Math.floor((today - new Date(today.getFullYear(), 0, 0)) / 86400000);
+  
+  const chapters = BhagavadGita.all();
+  const totalVerses = chapters.reduce((sum, ch) => sum + ch.verses.length, 0);
+  const verseIndex = dayOfYear % totalVerses;
+  
+  let currentIndex = 0;
+  for (const chapter of chapters) {
+    if (currentIndex + chapter.verses.length > verseIndex) {
+      const verse = chapter.verses[verseIndex - currentIndex];
+      return {
+        chapter: chapter.chapter_number,
+        verse: verse.verse_number,
+        text: verse.english
+      };
+    }
+    currentIndex += chapter.verses.length;
+  }
+}
+
+console.log(getDailyVerse());
+```
+
+### Wisdom Search Engine
+
+```javascript
+function searchWisdom(query) {
+  const results = {
+    gita: BhagavadGita.search(query),
+    ramayana: Ramcharitmanas.search(query),
+    mahabharat: Mahabharata.search(query)
+  };
+  
+  console.log(`🔍 Search Results for "${query}":`);
+  console.log(`📖 Bhagavad Gita: ${results.gita.length} matches`);
+  console.log(`📜 Ramcharitmanas: ${results.ramayana.length} matches`);
+  console.log(`🏛️ Mahabharat: ${results.mahabharat.length} matches`);
+  
+  return results;
+}
+
+searchWisdom('dharma');
+```
+
+---
+
+## 📝 Verse Reference Format
+
+| Text | Format | Examples |
+|------|--------|----------|
+| **Bhagavad Gita** | `chapter, verse` | `1`, `34`, `46` |
+| **Ramcharitmanas** | `kand, verse` | `1.1`, `3.20`, `6`, `18` |
+| **Mahabharat** | `parva, section` | `36`, `121` |
+
+---
+
+## 🗺️ Roadmap
+
+- [x] ✅ **Bhagavad Gita** - Complete with commentary
+- [x] ✅ **Ramcharitmanas** - All 7 Kands
+- [x] ✅ **Mahabharat** - All 18 Parvas
+- [ ] 🔄 **Upanishads** - Major Upanishads collection
+- [ ] 🔄 **Vedas** - Rig, Sama, Yajur, Atharva
+- [ ] 🔄 **Audio Support** - Pronunciation guides
+- [ ] 🔄 **Cross-references** - Inter-text connections
+- [ ] 🔄 **Advanced Analytics** - Verse analysis tools
+- [ ] 🔄 **Multilingual Search** - Enhanced search capabilities
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions! Here's how you can help:
+
+1. **Fork** the repository
+2. **Create** a feature branch (`git checkout -b feature/AmazingFeature`)
+3. **Commit** your changes (`git commit -m 'Add some AmazingFeature'`)
+4. **Push** to the branch (`git push origin feature/AmazingFeature`)
+5. **Open** a Pull Request
+
+### Development Setup
+
+```bash
+git clone https://github.com/itz-rajkeshav/sacred-texts.git
+cd sacred-texts
+npm install
+npm run test
+```
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 🙏 Acknowledgments
+
+- Sacred texts sourced from authentic translations
+- Community contributors and maintainers
+- Open source community support
+
+---
+
+## 📞 Support
+
+- 📧 **Email**: [support@divine-books.com](mailto:itsrajkeshav@gmail.com)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/itz-rajkeshav/sacred-texts/issues)
+---
+
+<div align="center">
+
+**Made with ❤️ for the preservation and accessibility of sacred wisdom**
+
+[⭐ Star this project](https://github.com/itz-rajkeshav/sacred-texts) | [🐛 Report Bug](https://github.com/itz-rajkeshav/sacred-texts/issues)
+
+</div>

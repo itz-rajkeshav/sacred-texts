@@ -10,6 +10,16 @@ export interface RamcharitmanasVerse {
     verse_number: number;
     content: string;
 }
+export interface MahabharataSection {
+    section_number: number;
+    title: string;
+    content: string;
+}
+export interface MahabharataParva {
+    parva_name: string;
+    total_sections: number;
+    sections: MahabharataSection[];
+}
 export interface Chapter {
     chapter_number: number;
     title: string;
@@ -26,6 +36,14 @@ export interface ScriptureModule {
     chapter(num: number): Chapter | undefined;
     verse(chapterNum: number, verseNum: number): Verse | undefined;
     search(query: string): Verse[];
+}
+export interface MahabharatModule {
+    all(): MahabharataParva[];
+    parva(num: number): MahabharataParva | undefined;
+    parvaByName(name: string): MahabharataParva | undefined;
+    section(parvaNum: number, sectionNum: number): MahabharataSection | undefined;
+    sectionByName(parvaName: string, sectionNum: number): MahabharataSection | undefined;
+    search(query: string): MahabharataSection[];
 }
 export interface RamcharitmanasModule {
     all(): RamcharitmanasChapter[];

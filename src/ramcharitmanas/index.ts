@@ -1,12 +1,12 @@
-import { RamcharitmanasModule, RamcharitmanasChapter, RamcharitmanasVerse } from '../type.js';
+import { RamcharitmanasModule, RamcharitmanasChapter, RamcharitmanasVerse } from '../type';
 
-import balkandData from './Data/balkand.json' with { type: 'json' };
-import ayodhyakandaData from './Data/ayodhyakanda.json' with { type: 'json' };
-import aranyakandaData from './Data/aranyakanda.json' with { type: 'json' };
-import kishkindhakandaData from './Data/kishkindhakanda.json' with { type: 'json' };
-import sundarkandaData from './Data/sundarkanda.json' with { type: 'json' };
-import lankakandaData from './Data/lankakanda.json' with { type: 'json' };
-import uttarakandaData from './Data/uttarakanda.json' with { type: 'json' };
+import balkandData from './Data/balkand.json';
+import ayodhyakandaData from './Data/ayodhyakanda.json';
+import aranyakandaData from './Data/aranyakanda.json';
+import kishkindhakandaData from './Data/kishkindhakanda.json';
+import sundarkandaData from './Data/sundarkanda.json';
+import lankakandaData from './Data/lankakanda.json';
+import uttarakandaData from './Data/uttarakanda.json';
 
 const chapterTitles: Record<number, string> = {
   1: 'Balkand',
