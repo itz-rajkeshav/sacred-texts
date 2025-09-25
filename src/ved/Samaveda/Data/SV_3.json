@@ -1,0 +1,76 @@
+{
+  "book_number": 3,
+  "title": "Section 3",
+  "summary": "The third section focuses on specific ritual occasions and seasonal celebrations. The hymns are arranged according to their ceremonial usage and include special chants for different types of sacrificial offerings.",
+  "hymns": [
+    {
+      "hymn_number": 1,
+      "verses": [
+        {
+          "verse_number": 1,
+          "sanskrit": "caturtha prapāṭhakaḥ . prathamo 'rdhaḥ"
+        },
+        {
+          "verse_number": 2,
+          "sanskrit": "caturtha prapāṭhakaḥ . dvitīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 3,
+          "sanskrit": "pañcama prapāṭhakaḥ . prathamo 'rdhaḥ"
+        },
+        {
+          "verse_number": 4,
+          "sanskrit": "pañcama prapāṭhakaḥ . dvitīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 5,
+          "sanskrit": "ṣaṣṭha prapāṭhakaḥ . prathamo 'rdhaḥ"
+        },
+        {
+          "verse_number": 6,
+          "sanskrit": "ṣaṣṭha prapāṭhakaḥ . dvitīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 7,
+          "sanskrit": "ṣaṣṭha prapāṭhakaḥ . tṛtīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 8,
+          "sanskrit": "saptama prapāṭhakaḥ . prathamo 'rdhaḥ"
+        },
+        {
+          "verse_number": 9,
+          "sanskrit": "saptama prapāṭhakaḥ . dvitīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 10,
+          "sanskrit": "saptama prapāṭhakaḥ . tṛtīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 11,
+          "sanskrit": "āṣṭama prapāṭhakaḥ . prathamo 'rdhaḥ"
+        },
+        {
+          "verse_number": 12,
+          "sanskrit": "āṣṭama prapāṭhakaḥ . dvitīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 13,
+          "sanskrit": "āṣṭama prapāṭhakaḥ . tṛtīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 14,
+          "sanskrit": "navama prapāṭhakaḥ . prathamo 'rdhaḥ"
+        },
+        {
+          "verse_number": 15,
+          "sanskrit": "navama prapāṭhakaḥ . dvitīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 16,
+          "sanskrit": "navama prapāṭhakaḥ . tṛtīyo 'rdhaḥ"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "book_number": 2,
+  "title": "Section 2",
+  "summary": "The second section continues the liturgical arrangements with emphasis on various deities including Agni, Indra, and the Maruts. The musical notations and melodic structures become more complex, reflecting the sophisticated nature of Vedic musical tradition.",
+  "hymns": [
+    {
+      "hymn_number": 1,
+      "verses": [
+        {
+          "verse_number": 1,
+          "sanskrit": "ṣaṣṭha prapāṭhakaḥ . dvitīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 2,
+          "sanskrit": "āraṇya ārcikaḥ āraṇya kāṇḍam"
+        },
+        {
+          "verse_number": 3,
+          "sanskrit": "mahānāmnya ārcikaḥ"
+        },
+        {
+          "verse_number": 4,
+          "sanskrit": "uttara ārcikaḥ prathama prapāṭhakaḥ . prathamo 'rdhaḥ asitaḥ kāśyapo devalo vā. gāyatrī. pavamānaḥ somaḥ."
+        },
+        {
+          "verse_number": 5,
+          "sanskrit": "kaśyapo mārīcaḥ. gāyatrī. pavamānaḥ somaḥ."
+        },
+        {
+          "verse_number": 6,
+          "sanskrit": "śataṃ vaikhānasāḥ, gāyatrī, pavamānaḥ somaḥ."
+        },
+        {
+          "verse_number": 7,
+          "sanskrit": "bharadvājo bārhaspatyaḥ, gāyatrī, agniḥ."
+        },
+        {
+          "verse_number": 8,
+          "sanskrit": "viśvāmitro gāthinaḥ jamadagnirvā, gāyatrī, mitrāvaruṇau."
+        },
+        {
+          "verse_number": 9,
+          "sanskrit": "irīmbiṭhiḥ kāṇvaḥ. gāyatrī. indraḥ."
+        },
+        {
+          "verse_number": 10,
+          "sanskrit": "viśvāmitro gāthinaḥ. gāyatrī. indrāgnī."
+        },
+        {
+          "verse_number": 11,
+          "sanskrit": "amahīyurāṅgirasaḥ. gāyatrī. pavamānaḥ somaḥ."
+        },
+        {
+          "verse_number": 12,
+          "sanskrit": "prathama prapāṭhakaḥ . dvitīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 13,
+          "sanskrit": "dvitīya prapāṭhakaḥ . prathamo 'rdhaḥ"
+        },
+        {
+          "verse_number": 14,
+          "sanskrit": "dvitīya prapāṭhakaḥ . dvitīyo 'rdhaḥ"
+        },
+        {
+          "verse_number": 15,
+          "sanskrit": "tṛtīya prapāṭhakaḥ . prathamo 'rdhaḥ"
+        },
+        {
+          "verse_number": 16,
+          "sanskrit": "tṛtīya prapāṭhakaḥ . dvitīyo 'rdhaḥ"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,845 @@
+{
+    "book_number": 12,
+    "title": "Kāṇḍa 12",
+    "summary": "The 12th Kāṇḍa of the Atharvaveda contains sacred hymns and verses for various practical and spiritual purposes.",
+    "hymns": [
+        {
+            "hymn_number": 1,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "agnis takmānam apa bādhatām itaḥ somo grāvā marutaḥ pūtadakṣāḥ | vedir barhiḥ samidhaḥ śośucānā apa rakṣāṃsy amuyā dhamantu"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "ayaṃ yo ruro abhiśocayiṣṇur viśvā rūpāṇi haritā kṛṇoti | tasmai te 'ruṇāya babhrave tapur maghāya namo 'stu takmane"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "takman sārthinam icchasva vaśī san mṛḍayāsi naḥ | athehi yatra te gṛhā aninūrtteṣu dasyuṣu"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "yaḥ puruṣaḥ pāruṣeyo 'vadhvaṃsa ivāruṇaḥ | takmānaṃ viśvadhāvīrya- -adharāñcaṃ parā suva"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "adharāñcaṃ pra hiṇomi manas kṛtvā takmane | śakambharasya muṣṭihā punar gaccha mahāvṛṣān"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "mahāvṛṣān mūjavata oka edhi paretya | vratāni takmane brūmo anyakṣetrāṇi vā imāḥ"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "oko asya mūjavanta oko asya mahāvṛṣāḥ | yāj jātas takmaṃ tād asi balihikeṣu nyocaraḥ"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "takman vyāla vigada vyaṅga bhūri yāvaya | dāsīṃ niṣṭakvarīm iccha tāṃ vajreṇa sam arpaya"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "giriṃ gaccha girijāsi girau te māhiṣo gṛhaḥ | dāsīm iccha prapharvyaṃ tāṃ takman vīva dhūnuhi"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "yas tvaṃ śīto atho rūraḥ saha kāsāvīviyaḥ | bhimās te takman hetayas tābhi sma pari vṛṅdhi naḥ (1)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 2,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "takman bhrātrā balāsena svasrā kāsikayā saha | pāmnā bhrātṛvyeṇa naśyeto maraṭāṅ abhi"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "gandhāribhyo mūjavadbhyaḥ kāśibhyo magadhebhyaḥ | jane priyam iva śevadhiṃ takmānaṃ pari dadhmasi"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "nārkavindān nārvidālān nānnadīṃ vartakāvatīm | vratāni takmane brūmo anyakṣetrāṇi vā imāḥ"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "anyakṣetre na ramate sahasrākṣo amartyaḥ | abhūd u prārthas takmā sa gamiṣyati balihikām"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "ado gaccha mūjavatas tato vā gha parastaram | mā smāto abhyair naḥ punas tat tvā takmann upa bruve"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "parasmaiva tvaṃ cara paramasyāṃ parāvati | yathā no nāntam āyasi yathā no nābhiśocayā (2)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 3,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "yatheyam urvī pṛthivī vṛddhaiva garbham ādadhe | evā dadhāmi te garbhaṃ tasmai tvām avase huve"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "viṣṇur yoniṃ kalpayatu tvaṣṭā rupāṇi piṃśatu | ā siñcatu prajāpatir dhātā garbhaṃ dadhātu te"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "garbhaṃ dhehi sinīvāli garbhaṃ dhehi sarasvati | garbhaṃ yuvam aśvināsyāmā dhattaṃ puṣkarasrajā"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "garbhaṃ te rājā varuṇo garbhaṃ devo bṛhaspatiḥ | garbhaṃ ta indraś cāgniś ca garbhaṃ dhātā dadhātu te"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "garbho asy oṣadhīnāṃ garbho vanaspatīnām | garbho viśvasya bhūtasya so agne garbham eha dhāḥ"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "yenauṣadhayo garbhinīḥ paśavo yena garbhinaḥ | teṣāṃ garbhasya yo garbhas tena tvaṃ garbhiṇī bhava"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "vi te granthiṃ cṛtāmasi dhātā garbhaṃ dadhātu te | ā yoniṃ putro rohatu jananaṃ prati jāyatām"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "janiṣṭa hi mahiyā ā yoniṃ sam ihāsarat | athā soma iva bhakṣaṇam ā garbhaḥ sīdatv ṛtviyam"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "dhātaḥ śreṣṭhena rūpeṇa- -asyā nāryā gavīnyoḥ | pumāṃsaṃ putram ā dhehi daśame māsi sūtave (3)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 4,
+            "verses": [
+                {
+                    "verse_number": 4,
+                    "sanskrit": "bhagaḥ śreṣṭhena rūpeṇa- -asyā nāryā gavīnyoḥ | pumāṃsaṃ putram ā dhehi daśame māsi sūtave"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "adhi skanda vīrayasva garbham ā dhehi yonyām | vṛṣāṇaṃ vṛṣṇyāvantaṃ prajāyai tvā nayāmasi"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "yad veda rājā varuṇo veda devo bṛhaspatiḥ | indro yad vṛtrahā veda taṃ garbhakaraṇaṃ piba"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "vi jihīṣva bārhatsāme garbhas te yonim ā śayām | dadan te putraṃ devāḥ somapām ubhayāvinam"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "somasya tva rtviyena- -upaimi garbhakṛtvane | tatas te putro jāyatāṃ kartavai vīryebhyaḥ (4)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 5,
+            "verses": [
+                {
+                    "verse_number": 2,
+                    "sanskrit": "vibādhaṃ cit sahamānaṃ tvām agne janayāmasi | jātāṃ janiṣyamāṇāṃ sapatnān pra ṇudasva me"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "aśvatthasyārohasya vṛkṣasyāraṇayaḥ kṛtāḥ | tato jātāya te 'jani vīḍujambhāgnir agnaye"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "taṃ jātaṃ jātavedasam ā dadhāmy amartyam | pāvakam agnim ūtaye śucimantaṃ viṣāsahim"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "ut tanuṣva dhanuḥ prati muñcasva varma jahi śatrūn vīryā te kṛṇomi | atra radhyantu ya u te sapatnās tvam ekavṛṣo bhava"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "vṛṣabhaṃ tvā sajātānāṃ sapatnānāṃ viṣāsahim | hantāraṃ śatrūṇāṃ kṛṇmo virājaṃ gopatiṃ gavām"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "samudro 'sy apāṃ jyeṣṭha indro deveṣu vṛtrahā | vyāghraṃ siṃhaṃ tvā kṛṇmo damitāraṃ pṛtanyatām"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "indra iva dasyūn adharān kṛṇuṣva- -ugra iva vāto viśṛṇan sapatnān | te śuṣyantv apa dāvād iva- -agneḥ paryavīvarathā enān"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "saṃ vṛścaināṃs te śuṣyantu vṛścainān mopajāṃ śiṣaḥ | sapatnān sarvāṃs tṛḍhvā tvam ekavṛṣo bhava"
+                }
+            ]
+        },
+        {
+            "hymn_number": 6,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "asapatnaḥ sapatnahā- -indra ivāriṣṭo akṣitaḥ | adhaḥ sapatnās te padoḥ sarve santv abhiṣṭhitāḥ"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "mlāyantu te khātamūlāḥ sapatnā agnim eṣāṃ nir hvayāmi śarīrāt | haviṣaiṣām api dadhāmi prāṇāṃs tathaibhyo amuciḥ kṛtāḥ"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "abhivardham abhibhavaṃ sapatnakṣayaṇaṃ haviḥ | rāṣṭrāya tubhyaṃ kṛṇmaḥ sapatnebhyaḥ parābhavan"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "yo naḥ svo yo araṇo 'rātiyati pūruṣaḥ | idhmasyeva prakṣāyakas tasya moccheṣi kiṃ cana"
+                }
+            ]
+        },
+        {
+            "hymn_number": 7,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "tvayā pūrvam ātharvāṇo jaghnū rakṣāṃsy oṣadhe | tvayā jaghāna kaśyapas tvayā kṛṇvo agastyaḥ"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "tvayā vayam apsaraso gandharvāṃś cātayāmasi | ajaśṛṅgy aja rakṣaḥ sarvān gandhena nāśaya"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "nadīṃ yantv apsaraso apāntāram iva śvasan | gulgulū pīlā nalady aukṣagandhiḥ pramandinī"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "yatrāmartyā apsv antaḥ samudre turūr nīlī turvaśī puṇḍarīkā | tat paretā apsarasaḥ pratibuddhā abhūtana"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "yatra vo 'kṣā haritā arjunā āghāṭāḥ kakaryaḥ saṃvadanti | tat paretā apsarasaḥ pratibuddhā abhūtana"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "iyaṃ vīrucchikhaṇḍino gandharvasyāpsarāpateḥ | bhinattu muṣkāv api yātu śephaḥ"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "eyam agann oṣadhir vīrudhāṃ vīryāvatī | ajaśṛṅgy arāṭakī tīkṣṇaśṛṅgī vy ṛṣatu (7)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 8,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "apeteto apsaraso gandharvā yatra vo gṛhāḥ | tīkṣṇaśṛṅgy arāṭaky ajaśṛṅgī vy ṛṣatu"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "jāyā veda vo apsaraso gandharvāḥ patayo yūyam | apa krāmat puruṣād amartyā martyaṃ mā sacadhvam"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "bhīmā indrasya hetayaḥ śatamṛṣṭīr ayasmai | tābhir gandharvān abhaidyān avakādān vy ṛṣatu"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "avakādām̐ abhiśoco bhitsu dyotayamāmakān | gandharvān sarvān oṣadhe pra ṇudasva parā ṇaya"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "unmādayantīr abhiśocayantīr muniṃ nagnaṃ kṛṇvatīr moghahāsinam | apsaraso raghaṭo yāś caranti gandharvapatnīr ajaśṛṅgy āśaye"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "śvetīkṛṇvānaḥ puruṣaṃ viśvā rūpāṇi bobhuvat | śvevaikaṃ kapir ivaikaṃ kumāraḥ sarvakeśakaḥ | priyo dṛśe bhūtvā gandharvaḥ sacate striyaṃ tam ito nāśayāmasi (8)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 9,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "yo vai vaśāṃ devayate pacate vāhutāmamā | mṛtyoḥ sa badhyate pāśe devānāṃ ca yamasya ca"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "dakṣiṇāṃ sūryām aditiṃ vadanti vaśāṃ vācaṃ kalpayantaḥ samānīm | sapta ṛṣayo ni dadhur vācam etāṃ sarasvatī mṛḍayā kalpayantaḥ"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "imāṃ vaśāṃ vācam āhur vaśeti tisro vaśā atihitāḥ sadhasthe | tāsām agnau manasaikāṃ juhomi tāṃ naḥ svādvīṃ bhūtapatiḥ kṛṇotu"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "svadvīṃ na etāṃ savitā kṛṇotu svadvīṃ na etāṃ janitā paśūnām | juhudhy agne vayunāni vidvāṃs tāṃ naḥ svādvīṃ bhūtapatiḥ kṛṇotu"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "idaṃ tṛtīyaṃ vaśinī vaśāśi mahimne tvā garbho abhy ā viveśa | uśatī tvam uśato gaccha devān satyāḥ santu yajamānasya kāmāḥ"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "iyam ambhasā vājasutastabhe gaur yasyām indro varuṇas titviṣāte | nṛmṇam anṛmṇaṃ sacata iyam āgan dhīraḥ paśur vīryam ā viveśa"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "vaśā sasūva sthaviraṃ vipaścitaṃ vaśā sasūva vaṣkayaṃ divispṛśan | vaśā sasūva taruṇaṃ vibhājane vaśā sasūva saṃjitaṃ dhanānām"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "yat prokṣaṇam apatad barhiṣas pari dakṣiṇato vedyā indriyāvat | vaśā saṃbhūtyādhi gaur amīmet tasyāḥ pīvo abhavad varmavāsasam"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "namo mahimna uta cakṣuṣe vāṃ vaśarṣabho manasā tat kṛṇomi | devām̐ apītaṃ pathibhiḥ śivebhir mā no hiṃsiṣṭaṃ harasā daivyena"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "vaśām askandad ṛṣabhas tiṣṭhantīm adhi tantuṣu | garbhaṃ tam adya ko veda yatidhā so akalpayat (9)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 10,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "rūpam ekaḥ pary abhavad rājā nāmaika ucyate | patīrūpasyaiko rūpaṃ rūpam ekaḥ sukṛtvanām"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "prajāpatiḥ parameṣṭhī mṛtyur viśvānaraḥ svaḥ | sarasvānasyā yajñasya vaśāyā adhi jajñire"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "yasya gṛha ādāyeta vaśā devakṛtaṃ haviḥ | nidhānam asyā eṣyaṃ duhitre patyām iva"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "nāsyāḥ sakṛd abhi tiṣṭhen nāsya śloṇā gṛhe syāt | vaśā kanyeva durmaṅkā- -apacityā vijānatā"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "naināṃ rakṣed brāhmaṇebhyo nāmā vi glāpayāti ca | yatīṃ na pratyāvartayed yasya goṣu vaśā syāt"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "nāsyā vaśām ā rundhed devā manuṣyā uta | vaśaṃ yad anvaid brahmaṇā tasmād eṣābhavad vaśā"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "vaśaṃ kṛṇvānā vaśinīyam āgan padaṃ kalyāṇy avapaśyamānā | aniṣṭyeṣṭim abhijāyamānā yajñasya mātrām abhikalpamānā"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "indravantas te marutas turīyaṃ bhejire vaśe | turīyam ādityā rudrās turīyaṃ vasavo vaśe"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "turīya bhāja ādityān vaśāyāḥ kavayo viduḥ | athāsyāḥ pathyaikā tanuś catasraś cakl̥pe diśaḥ"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "vaśā panthām anv apaśyan nākapṛṣṭhaṃ svarvidām | ādityā enām anv āyann ṛṣayaś ca tapasvinaḥ (10)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 11,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "padepade kalpayanta ādityāṅgiraso yajuḥ | īḍānā anv āyan vaśān tadaiḍaṃ sāmocyate"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "vaśeḍā vaśānumatir vaśām āhuḥ sarasvatīm | virājaṃ manyante vaśāṃ vāg vaśā pṛthivī vaśā"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "vaśā deṣṭrī sinīvālī vaśoṣā nirṛtir vaśā | vaśāyāṃ mṛtyum aviśad ā mṛtyum aviśad vaśā"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "agnir vāg udakaṃ cakṣur mano vāto vaśī vaśā | tanvaṃ ko asyās taṃ veda yayodakrāmad ekayā"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "yāṃ cakṣuṣā manasā saṃvidānā hṛdā paśyanti kavayo manīṣinaḥ | tasyāḥ prajādhipatiḥ paśūnāṃ vaśā rājñā nāṃtaveṣā sṛṣṭiḥ"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "ko vaśāyā ūdho veda ka ulbaṃ ca jarāyu ca | stanān asyāḥ ko veda ka i tad veda yad duhe"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "aham asyā ūdho veda- -aham ulbaṃ ca jarāyu ca | stanān asyā ahaṃ veda- -atho tad veda yad duhe"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "nainām̐ ahaṃ rakṣeyaṃ dadyām eva syāc ca me | stanā hy asyā ahaṃ veda kṣīram ulbaṃ ca jarāyu ca"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "kṛttir yonir adhivāso jarāyu pāṇḍam ulbaṃ nābhir uṣṇīṣam asyāḥ | ā jarasaṃ dhayatu mātaraṃ vaśī brahmabhiḥ kl̥ptaḥ sa hy asya bandhuḥ (11)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 12,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "indrasya nu vīryāṇi pra vocaṃ yāni cakāra prathamāni vajrī | ahann ahim anv apas tatarda pra vakṣaṇā abhinat parvatānām"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "ahann ahiṃ parvate śiśriyāṇaṃ tvaṣṭāsmai vajraṃ svaryaṃ tatakṣa | vāśrā iva dhenavaḥ syandamānā añjaḥ samudram ava jagmur āpaḥ"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "vṛṣāyamāṇo 'vṛṇīta somaṃ trikadrukeṣv apibat sutasya | ā sāyakaṃ maghavādatta vajram ahann enaṃ prathamajām ahīnam"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "yad indrāhan prathamajām ahīnām ān māyinām amināḥ prota māyāḥ | āt sūryaṃ janayan dyām uṣāsaṃ tādītnā śatruṃ na kilā vivitse"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "ahan vṛtraṃ vṛtrataraṃ vyaṃsam indro vajreṇa mahatā vadhena | skadhāṃsīva kuliśenā vivṛkṇā- -ahiḥ śayad upapṛk pṛthivyāḥ"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "ayoddheva durmada ā hi juhve mahāvīraṃ tu vibādham ṛjīṣam | nātārīd asya samṛtiṃ vadhānāṃ saṃ rujānāḥ pipiṣa indraśatruḥ"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "apād ahasto apṛtanyad indram āsya vajram adhi sānau jaghāna | vṛṣṇo vadhriḥ pratimānaṃ babhūṣan purutrā vṛtro aśayad vyastaḥ"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "nadaṃ na bhinnam amuyā śayānaṃ mano ruhāṇā ati yanty āpaḥ | yāś cid vṛtro mahinā paryatiṣṭhat tāsām ahiḥ patsutaḥśīr babhūva"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "nicāvayā abhavad vṛtraputra- -indro asyā ava vadhar jabhāra | uttarā sūr adharaḥ putra āsīd dānuḥ śaye sahavatsā na dhenuḥ"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "atiṣṭhantīnām aniveśanānāṃ kāṣṭhānāṃ madhye nihitaṃ śarīram | vṛkasya niṇyaṃ vi caranty āpo dīrghaṃ tama āśayad indraśatruḥ (12)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 13,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "dāsapatnīr ahigopā atiṣṭhan niruddhā āpaḥ paṇineva gāvaḥ | apāṃ bilam apihitaṃ yad āsīd vṛtraṃ jaghanvām̐ apa tad vavāra"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "aśvyo vāro abhavas tad indra sṛke yat tvā pratyahan deva ekaḥ | ajayo gā ajayaḥ śūra somam avāsṛjaḥ sartave sapta sindhūn"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "nāsmai vidyun na tanyatuḥ śiṣedha na yāmyaham akirad dhrāduniṃ ca indraś ca yad yuyudhāte ahiś ca- -utāparībhyo maghavā vi jigye"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "aher yātāraṃ kam apaśya indra hṛdi yat te jaghnuṣo bhīr agacchat | nava ca yan navatiṃ ca sravantīḥ śyeno na bhīto ataro rajāṃsi"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "indro yāto 'vasitasya rājā śamasya ca śṛṅgiṇo vajrabāhuḥ | sed u rājā kṣayati carṣaṇīṇām arān na nemiḥ pari tā babhūva (13)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 14,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "yo jāta eva prathamo manasvān devo devān kratunā paryabhūṣat | yasya śuṣmād rodasī abhyasetāṃ nṛmṇasya mahnā sa janāsa indraḥ"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "yaḥ pṛthivīṃ vyadhamānām adṛṃhad yaḥ parvatān prakupitām̐ aramṇāt | yo antarikṣaṃ vimame varīyo yo dyām astabhnāt sa (janāsa indraḥ)"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "yo hatvāhim ariṇāt sapta sindhūn yo gā udājad apadhā valasya | yo aśmanor antar agniṃ jajāna saṃvṛk samatsu sa (janāsa indraḥ)"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "yenemā viśvā cyavanā kṛtāni yo dāsaṃ varṇam adharaṃ guhākaḥ | śvaghnīva yo jigīvām̐l lakṣam ādad aryaḥ puṣṭāni sa (…)"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "yaṃ smā pṛcchanti kuha seti ghoram utem āhur naiṣo astīty enam | so aryaḥ puṣṭīr vija ivā mināti śrad asmai dhatta sa (…)"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "yo radhrasya coditā yaḥ kṛśasya yo brahmaṇo nādhamānasya kīreḥ | yuktagrāvṇo yo 'vitā suśipraḥ sutasomasya sa (…)"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "yasyāśvāsaḥ pradiśi yasya gāvo yasya grāmā yasya viśve rathāsaḥ | yaḥ sūryaṃ ya uṣasaṃ jajāna yo apāṃ netā sa (…)"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "yaṃ krandasī saṃyatī vihvayate pare 'vara ubhayā amitrāḥ | samānaṃ cid ratham ātasthivāṃsā nānā havete sa (…)"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "yasmān na rte vijayante janāso yaṃ yudhyamānā avase havante | yo viśvasya pratimānaṃ babhūva yo acyutacyut sa (…)"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "yaḥ śaśvato mahy eno dadhānān abudhyamānān sarvā jaghāna | yaḥ śardhate nānudadāti śṛdhyāṃ yo dasyor hantā sa (…) (14)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 15,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "yaḥ śambaraṃ parvateṣu kṣiyantaṃ catvāriṃśyāṃ śarady anvavindat | ojāyamānaṃ yo ahiṃ jaghāna dānuṃ śayānaṃ sa (…)"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "yaḥ śambaraṃ paryacarac chaśībir yo vā vṛkasya nāpibat sutam | antar girau yajamānaṃ bahuṃ janaṃ yas taṃ nāsūrukṣu sa (…)"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "yaḥ saptaraśmir vṛṣabhas tuviṣmān avāsṛjat sartave sapta sindhūn | yo rauhiṇam asphurad vajrabāhur dyām ārohantaṃ sa (…)"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "dyāvā cid asmai pṛthivī namete śuṣmāc cid asya parvatā bhayante | yaḥ somapā nicito vajrabāhur yo vajrahastaḥ sa (…)"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "yaḥ sunvantam avati yaḥ pacantaṃ yaḥ śaṃsantaṃ yaḥ śaśamānam ūtī | yasya brahma vardhanaṃ yasya somo yasyedaṃ rādhaḥ sa janāsa indraḥ"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "yaḥ sunvate pacate dudhra ā cid vājaṃ dadarṣi sa kilāsi satyaḥ | vayaṃ ta indra viśvaha priyāsaḥ suvīrāso vidatham ā vadema"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "jāto vyakhyat pitror upasthe bhuvo na veda janituḥ parasya | taviṣyamāṇo nv ojo akhyad vratā devānāṃ sa janāsa indraḥ"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "yaḥ somakāmo haryaśva āsu yasmād rejante bhuvanāni viśvā | yo jaghāna śambaraṃ yaś ca śuṣṇaṃ ya ekavīraḥ sa janāsa indraḥ (15)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 16,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "śaṃ na indrāgnī bhavatām avobhiḥ śaṃ na indrāvaruṇā rātahavyā | śam indrāsomā sa vitāya śaṃ yoḥ śaṃ na indrāpūṣaṇā vājasātau"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "śaṃ no bhagaḥ śam u naḥ śaṃso astu śaṃ naḥ purundhiḥ śam u santu rāyaḥ | śaṃ naḥ satyasya sūyamasya śaṃsaḥ śaṃ no aryamā purujāto astu"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "śaṃ no dhātā śam u dhartā no astu śaṃ na urūcī bhavatu svadhābhiḥ | śaṃ rodasī bṛhatī śaṃ no adriḥ śaṃ no devānāṃ suhavāni santu"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "śaṃ no agnir jyotiranīko astu śaṃ mitrāvaruṇāv aśvinā śam | śaṃ naḥ sukṛtāṃ sukṛtāni santu śaṃ na iṣiro abhi vātu vātaḥ"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "śaṃ no dyāvāpṛthivī pūrvahūtau śam antarikṣaṃ dṛśaye no astu | śaṃ na oṣadhīr vanino bhavantu śaṃ no rajasaḥ patir astu jiṣṇuḥ"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "śaṃ na indro vasubhir devo astu śam ādityebhir varuṇaḥ suśaṃsaḥ | śaṃ no rudro rudrebhir jalāṣaḥ śaṃ nas tvaṣṭā gnābhir iha śṛṇotu"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "śaṃ naḥ somo bhavatu brahma śaṃ naḥ śaṃ no grāvāṇaḥ śam u santu yajñāḥ | śaṃ naḥ svarūṇāṃ mitayo bhavantu śaṃ naḥ prasvaḥ śam v astu vediḥ"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "śaṃ naḥ sūrya urucakṣā ud etu śaṃ no bhavantu pradiśaś catasraḥ | śaṃ naḥ parvatā dhruvayo bhavantu śaṃ naḥ sindhavaḥ śam u santv āpaḥ"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "śaṃ no aditir bhavatu vratebhiḥ śaṃ no bhavantu marutaḥ svarkāḥ | śaṃ no viṣṇuḥ śam u pūṣā no astu śaṃ no bhavitraṃ śam v astu vāyuḥ"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "śaṃ no devaḥ savitā trāyamānaḥ śaṃ no bhavantūṣaso vibhātīḥ | śaṃ naḥ parjanyo bhavatu prajābhyaḥ śaṃ naḥ kṣetrasya patir astu śambhuḥ (16)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 17,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "śaṃ naḥ satyasya patayo bhavantu śaṃ no arvantaḥ śam u santu gāvaḥ | śaṃ na ṛbhavaḥ sukṛtaḥ suhastāḥ śaṃ no bhavantu pitaro haveṣu"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "śaṃ no devā viśvadevā bhavantu śaṃ sarasvatī saha dhībhir astu | śam abhiṣācaḥ śam u rātiṣācaḥ śaṃ no divyāḥ pārthivāḥ śaṃ no apyāḥ"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "śaṃ no aja ekapād devo astu śam ahir budhnyaḥ śaṃ samudraḥ | śaṃ no apāṃ nāpat perur astu śaṃ naḥ pṛśnir bhavatu devagopāḥ"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "ādityā rudrā vasavo juṣantām idaṃ brahma kriyamāṇaṃ navīyaḥ | śṛṇvantu no divyāḥ pārthivāso gojātā uta ye yajñiyāsaḥ"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "ye devānām ṛtvijo yajñiyāso manor yajatrā amṛtā ṛtajñāḥ | te no rāsantām urugāyam adya yūyaṃ pāta svastibhiḥ sadā naḥ"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "tad astu mitrāvaruṇā tad agne śaṃ yor asmabhyam idam astu śastam | aśīmahi gātum uta pratiṣṭhāṃ namo dive bṛhate sādanāya (17)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 18,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "agnāv agniś carati praviṣṭa ṛṣīṇāṃ putro adhirāja eṣaḥ | tasmai juhomi haviṣā ghṛtena mā devānāṃ yūyavad bhāgadheyam"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "yukto vaha jātavedaḥ purastād agne viddhi kriyamāṇaṃ yathedam | tvaṃ bhiṣag bheṣajasyāpi kartā tvayā gām aśvaṃ puruṣaṃ sanema"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "tathā tvam agne kṛṇu jātavedo 'nena vidvān haviṣā yaviṣṭha | piśāco asya yatamo jaghāsa yathā so asya paridhiṣ patāti"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "yo 'sya dideva yatamo jaghāsa yathā so asya paridhiṣ patāti | tathā tvam agne kṛṇu jātavedo viśvebhir devaiḥ saha saṃvidānaḥ"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "akṣyau ni vidhya hṛdayaṃ ni vidhya jihvāṃ ni tṛndhi pra dataḥ śṛṇīhi | piśāco asya yatamo jaghāsa- -agne yaviṣṭha prati taṃ śṛṇīhi"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "yad asya hṛtaṃ vihṛtaṃ yat parābhṛtam ātmano jagdham uta yat piśācaiḥ | tad agne vidvān punar ā bhara tvaṃ śarīre prāṇam asum erayāsya"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "apāṃ tvā pāne yatamo dadambha- -odane manthe yadi vota lehe | tad ātmanā prajayā piśācā vi yātayantām agado 'yam astu"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "kṣīre tvā māṃse yatamo dadambha- -akṛṣṭapacye aśane dhānye yaḥ | tad ātmanā prajayā piśācā vi yātayantām agado 'yam astu"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "āme supakve śabale vipakve ya imaṃ piśāco aśane dadambha | tam indro vājī vajreṇa hantu bhinattu somaḥ śiro asya dhṛṣṇuḥ"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "divā tvā naktaṃ yatamo dadambha kravyād yātuḥ śayane piśācaḥ | tad agne vidvān pra daha kṣiṇīhy apy enaṃ dhehi nirṛter upasthe (18)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 19,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "somasyendrasya varuṇasya rājño viṣṇor balena savituḥ savena | agner hotreṇa pra ṇude piśācān yaviṣṭhasya brahmaṇā jātavedasaḥ"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "kravyādam agne rudhiraṃ piśācaṃ manohanaṃ jahi jātavedaḥ sahobhiḥ | śraddhemaṃ brahma juṣatāṃ dakṣiṇāyur yathā jīvāty agado bhavāti"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "punas tvā prāṇaḥ punar aitv āyuḥ punaś cakṣuḥ punar aitu śrotram | apaghnā no duritāni viśvā śataṃ himāḥ sarvavīrā madema"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "punar asmai mano dhehi punar āyuḥ punar balam | apānām asya prāṇaṃ ca- -agne vardhaya jīvase"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "cakṣuḥ sūrya punar dehi vāta prāṇaṃ sam īraya | śarīram asya māṃsāny agne saṃ bhārayā tvam"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "sam ā bhara jātavedo yaj jagdhaṃ yat parābhṛtam | gātrāṇy asya kalpaya punar ā pyāyatām ayam"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "somasyeva jātavedo aṃśur ā pyāyatām ayam | agne virapsinaṃ medhyam ayakṣmaṃ kṛṇu jīvase"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "saṃ mā siñcantu maruta ity ekā"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "vi muñcāmi brahmaṇā jātavedasam agniṃ hotāram ajaraṃ rathaspṛtam | sarvā devānāṃ janimāni vidvān yathābhāgaṃ vahatu havyam agniḥ"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "ye pumāṃso yātudhāna yā striyo yātudhānyaḥ | balavad indrasya vajreṇa- -avācīnān ava hanmi tān (19)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 20,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "yaṃ śapāmo ya u naḥ śapāti yaṃ dviṣmo ya u dveṣat piśācaḥ | kravyādam agne mahatā vadhena tam atrāpi pra daha jātavedaḥ"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "mā yātumān vidata mṛḍitāram alokā asmai pradiśo bhavantu | sam enaṃ tapatāṃ rodasī ubhe tam atrāpi pra daha jatavedaḥ"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "jyotiṣmatīs tapanā yāś ca rocanā pratyoṣantīs tanvo yās te agne | tābhir me marmāṇy abhito dadasva mā tvā dabhan yātudhānā nṛcakṣaḥ"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "āpo devīḥ piśācānām apa nahyantv āsyam | yathemaṃ mamātmānam anādhṛṣya punaḥ patān"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "ye patanto yātudhānā divānaktam upācarān | rātrī mā tebhyo rakṣatv ahna ātmānaṃ pari dade (20)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 21,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "imaṃ badhnāmi te maṇiṃ dīrghāyutvāya tejase | darbhaṃ sapatnajambhanaṃ dviṣatas tapanaṃ hṛdaḥ"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "dviṣatas tāpayan hṛdaḥ śatrūṇāṃ tāpayan manaḥ | durhārdaḥ sarvāṃs tvaṃ darbha gharma ivābhīt sutāpayan"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "gharma ivābhitapan darbha dviṣato nitapan maṇe | hṛdaḥ sapatnānāṃ bhindhi- -indra iva virujaṃ valam"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "bhindhi darbha sapatnānāṃ hṛdayaṃ dviṣatāṃ maṇe | udyaṃ tvacam iva bhūmyāḥ śira eṣāṃ vi pātaya"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "bhindhi darbha sapatnān me bhindhi me pṛtanāyataḥ | bhindhi me sarvān durhārdo bhindhi me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "chindhi darbha sapatnān me chindhi me pṛtanāyataḥ | chindhi me sarvān durhārdaś chindhi me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "vṛśca darbha sapatnān me vṛśca me pṛtanāyataḥ | vṛśca me sarvān durhārdo vṛśca me (dviṣato maṇe)"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "kṛnta darbha sapatnān me kṛnta me pṛtanāyataḥ | kṛnta me sarvān durhārdaḥ kṛnta me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "piṃśa darbha sapatnān me piṃśa me pṛtanāyataḥ | piṃśa me sarvān durhārdaḥ piṃśa me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "vidhya darbha sapatnān me vidhya me pṛtanāyataḥ | vidhya me sarvān durhārdo vidhya me dviṣato maṇe (21)"
+                }
+            ]
+        },
+        {
+            "hymn_number": 22,
+            "verses": [
+                {
+                    "verse_number": 1,
+                    "sanskrit": "nikṣa darbha sapatnān me nikṣa me pṛtanāyataḥ | nikṣa me sarvān durhārdo nikṣa me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 2,
+                    "sanskrit": "tṛndhi darbha sapatnān me tṛndhi me pṛtanāyataḥ | tṛndhi me sarvān durhārdas tṛndhi me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 3,
+                    "sanskrit": "bhaṅdhi darbha sapatnān me bhaṅdhi me pṛtanāyataḥ | bhaṅdhi me sarvān durhārdo bhaṅdhi me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 4,
+                    "sanskrit": "mṛṇa darbha sapatnān me mṛṇa me pṛtanāyataḥ | mṛṇa me sarvān durhārdo mṛṇa me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 5,
+                    "sanskrit": "mantha darbha sapatnān me mantha me pṛtanāyataḥ | mantha me sarvān durhārdo mantha me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 6,
+                    "sanskrit": "piṇḍhi darbha sapatnān me piṇḍhi me pṛtanāyataḥ | piṇḍhi me sarvān durhārdaḥ piṇḍhi me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 7,
+                    "sanskrit": "oṣa darbha sapatnān me oṣa me pṛtanāyataḥ | oṣa me sarvān durhārda oṣa me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 8,
+                    "sanskrit": "daha darbha sapatnān me daha me pṛtanāyataḥ | daha me sarvān durhārdo daha me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 9,
+                    "sanskrit": "jahi darbha sapatnān me jahi me pṛtanāyataḥ | jahi me sarvān durhārdo jahi me dviṣato maṇe"
+                },
+                {
+                    "verse_number": 10,
+                    "sanskrit": "yat te darbha jarāmṛtyū sa te marmasu varma te | tenemaṃ varmiṇaṃ kṛtvā sapatnān jahi vīryaiḥ"
+                },
+                {
+                    "verse_number": 11,
+                    "sanskrit": "śataṃ te darbha varmāṇi sahasraṃ vīryāṇi te | tam asmai viśve tvāṃ devā jarase bhartavā aduḥ"
+                },
+                {
+                    "verse_number": 12,
+                    "sanskrit": "tvām āhur devavarma tvāṃ darbha brahmaṇaspatim | tvām indrasyāhur varma tvaṃ rāṣṭrāṇi rakṣasi"
+                },
+                {
+                    "verse_number": 13,
+                    "sanskrit": "sapatnakṣayaṇaṃ darbhaṃ dviṣatas tapanaṃ hṛdaḥ | maṇiṃ kṣatrasya vardhanaṃ tanūpānaṃ kṛṇomi te"
+                },
+                {
+                    "verse_number": 14,
+                    "sanskrit": "yat samudro abhyakrandat parjanyo vidyutā saha | tato hiraṇyayo bindus tato darbho ajāyata (22)"
+                }
+            ]
+        }
+    ]
+}

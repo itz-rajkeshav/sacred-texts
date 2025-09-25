@@ -16,7 +16,7 @@ export {
   search as searchRamcharitmanasVerses
 } from './ramcharitmanas/index';
 
-export { 
+export {
   default as Mahabharata,
   all as getAllMahabharataParvas,
   parva as getMahabharataParva,
@@ -25,3 +25,15 @@ export {
   sectionByName as getMahabharataSectionByName,
   search as searchMahabharataSections
 } from './mahabharata/index';
+
+export {
+  default as Ved,
+  RigVeda,
+  Atharvaveda,
+  Samaveda,
+  all as getAllRigVedaBooks,
+  book as getRigVedaBook,
+  hymn as getRigVedaHymn,
+  verse as getRigVedaVerse,
+  search as searchRigVedaVerses
+} from './ved/index';

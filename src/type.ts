@@ -55,3 +55,81 @@ export interface Verse {
     verse(chapterNum: number, verseNum: number): RamcharitmanasVerse | undefined;
     search(query: string): RamcharitmanasVerse[];
   }
+
+  // RigVeda interfaces
+  export interface RigVedaVerse {
+    verse_number: number;
+    sanskrit: string;
+  }
+
+  export interface RigVedaHymn {
+    hymn_number: number;
+    verses: RigVedaVerse[];
+  }
+
+  export interface RigVedaBook {
+    book_number: number;
+    title: string;
+    summary: string;
+    hymns: RigVedaHymn[];
+  }
+
+  export interface RigVedaModule {
+    all(): RigVedaBook[];
+    book(num: number): RigVedaBook | undefined;
+    hymn(bookNum: number, hymnNum: number): RigVedaHymn | undefined;
+    verse(bookNum: number, hymnNum: number, verseNum: number): RigVedaVerse | undefined;
+    search(query: string): RigVedaVerse[];
+  }
+
+  // Atharvaveda interfaces (uses same structure as RigVeda)
+  export interface AtharvavedaVerse {
+    verse_number: number;
+    sanskrit: string;
+  }
+
+  export interface AtharvavedaHymn {
+    hymn_number: number;
+    verses: AtharvavedaVerse[];
+  }
+
+  export interface AtharvavedaBook {
+    book_number: number;
+    title: string;
+    summary: string;
+    hymns: AtharvavedaHymn[];
+  }
+
+  export interface AtharvavedaModule {
+    all(): AtharvavedaBook[];
+    book(num: number): AtharvavedaBook | undefined;
+    hymn(bookNum: number, hymnNum: number): AtharvavedaHymn | undefined;
+    verse(bookNum: number, hymnNum: number, verseNum: number): AtharvavedaVerse | undefined;
+    search(query: string): AtharvavedaVerse[];
+  }
+
+  // Samaveda interfaces (uses same structure as RigVeda)
+  export interface SamavedaVerse {
+    verse_number: number;
+    sanskrit: string;
+  }
+
+  export interface SamavedaHymn {
+    hymn_number: number;
+    verses: SamavedaVerse[];
+  }
+
+  export interface SamavedaBook {
+    book_number: number;
+    title: string;
+    summary: string;
+    hymns: SamavedaHymn[];
+  }
+
+  export interface SamavedaModule {
+    all(): SamavedaBook[];
+    book(num: number): SamavedaBook | undefined;
+    hymn(bookNum: number, hymnNum: number): SamavedaHymn | undefined;
+    verse(bookNum: number, hymnNum: number, verseNum: number): SamavedaVerse | undefined;
+    search(query: string): SamavedaVerse[];
+  }

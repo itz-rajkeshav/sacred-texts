@@ -16,6 +16,9 @@
 | 📖 **Bhagavad Gita** | Complete text with all 18 chapters and 700 verses |
 | 📜 **Ramcharitmanas** | Full text with all 7 Kands (chapters) |
 | 🏛️ **Mahabharat** | All 18 parvas (books) with complete English translations |
+| 📿 **RigVeda** | Complete text with all 10 Mandalas in Sanskrit |
+| 📿 **Atharvaveda** | Complete text with all 20 Books in Sanskrit |
+| 📿 **Samaveda** | Partial text (1 book available) in Sanskrit |
 | 🌐 **Multi-language** | Sanskrit, Hindi, English, and Transliteration support |
 | 🔍 **Text Search** | Powerful search functionality across all verses |
 | 📝 **Commentary** | Detailed explanations for Bhagavad Gita verses |
@@ -39,10 +42,10 @@ npm install divine-books
 
 ```javascript
 // ES6 Modules (if your bundler supports it)
-import { BhagavadGita, Ramcharitmanas, Mahabharata } from 'divine-books';
+import { BhagavadGita, Ramcharitmanas, Mahabharata, RigVeda, Atharvaveda } from 'divine-books';
 
 // CommonJS (Node.js, most bundlers)
-const { BhagavadGita, Ramcharitmanas, Mahabharata } = require('divine-books');
+const { BhagavadGita, Ramcharitmanas, Mahabharata, RigVeda, Atharvaveda } = require('divine-books');
 
 // Get a verse from Bhagavad Gita
 const verse = BhagavadGita.verse(2, 47);
@@ -55,6 +58,10 @@ console.log(balkand.title); // "Balkand"
 // Search across Mahabharat
 const results = Mahabharata.search('Krishna');
 console.log(`Found ${results.length} references to Krishna`);
+
+// Get a verse from RigVeda
+const rigVerse = RigVeda.verse(1, 1, 1); // Book 1, Hymn 1, Verse 1
+console.log(rigVerse.sanskrit);
 ```
 
 ---
@@ -272,10 +279,12 @@ interface MahabharataSection {
 ## 🔍 Advanced Search Examples
 
 ```javascript
-// Multi-text search
+// Multi-text search across all scriptures
 const gitaResults = BhagavadGita.search('duty karma');
 const ramResults = Ramcharitmanas.search('भक्ति');
 const mahabharatResults = Mahabharata.search('dharma righteousness');
+const rigVedaResults = RigVeda.search('Agni');
+const atharvaResults = Atharvaveda.search('Om');
 
 // Character analysis
 const krishnaInGita = BhagavadGita.search('Krishna');
@@ -283,7 +292,13 @@ const krishnaInMahabharat = Mahabharata.search('Krishna');
 console.log(`Krishna mentioned ${krishnaInGita.length} times in Gita`);
 console.log(`Krishna mentioned ${krishnaInMahabharat.length} times in Mahabharat`);
 
-// Thematic search
+// Vedic deities search
+const agniVerses = RigVeda.search('Agni');
+const indraVerses = RigVeda.search('Indra');
+console.log(`Agni mentioned ${agniVerses.length} times in RigVeda`);
+console.log(`Indra mentioned ${indraVerses.length} times in RigVeda`);
+
+// Thematic search across texts
 const dharmaTheme = [
   ...BhagavadGita.search('dharma'),
   ...Mahabharata.search('dharma')
@@ -303,7 +318,12 @@ import {
   RamcharitmanasChapter,
   RamcharitmanasVerse,
   MahabharataParva,
-  MahabharataSection
+  MahabharataSection,
+  RigVedaBook,
+  RigVedaHymn,
+  RigVedaVerse,
+  AtharvavedaBook,
+  AtharvavedaVerse
 } from 'divine-books';
 
 // CommonJS
@@ -313,7 +333,9 @@ const {
   RamcharitmanasChapter,
   RamcharitmanasVerse,
   MahabharataParva,
-  MahabharataSection
+  MahabharataSection,
+  RigVedaBook,
+  RigVedaVerse
 } = require('divine-books');
 
 // Strongly typed usage
@@ -321,10 +343,13 @@ const chapter: Chapter | undefined = BhagavadGita.chapter(1);
 const verse: Verse | undefined = BhagavadGita.verse(1, 1);
 const kand: RamcharitmanasChapter | undefined = Ramcharitmanas.chapter(1);
 const parva: MahabharataParva | undefined = Mahabharata.parva(1);
+const rigBook: RigVedaBook | undefined = RigVeda.book(1);
+const rigVerse: RigVedaVerse | undefined = RigVeda.verse(1, 1, 1);
 
 // Type-safe search results
 const searchResults: Verse[] = BhagavadGita.search('dharma');
 const mahabharatResults: MahabharataSection[] = Mahabharata.search('Krishna');
+const rigResults: RigVedaVerse[] = RigVeda.search('Agni');
 ```
 
 ---
@@ -366,29 +391,119 @@ function searchWisdom(query) {
   const results = {
     gita: BhagavadGita.search(query),
     ramayana: Ramcharitmanas.search(query),
-    mahabharat: Mahabharata.search(query)
+    mahabharat: Mahabharata.search(query),
+    rigveda: RigVeda.search(query),
+    atharvaveda: Atharvaveda.search(query)
   };
   
   console.log(`🔍 Search Results for "${query}":`);
   console.log(`📖 Bhagavad Gita: ${results.gita.length} matches`);
   console.log(`📜 Ramcharitmanas: ${results.ramayana.length} matches`);
   console.log(`🏛️ Mahabharat: ${results.mahabharat.length} matches`);
+  console.log(`📿 RigVeda: ${results.rigveda.length} matches`);
+  console.log(`📿 Atharvaveda: ${results.atharvaveda.length} matches`);
   
   return results;
 }
 
 searchWisdom('dharma');
+searchWisdom('Agni'); // Great for Vedic searches
 ```
 
 ---
 
-## 📝 Verse Reference Format
+## 📝 Reference Format
 
-| Text | Format | Examples |
-|------|--------|----------|
-| **Bhagavad Gita** | `chapter, verse` | `1`, `34`, `46` |
-| **Ramcharitmanas** | `kand, verse` | `1.1`, `3.20`, `6`, `18` |
-| **Mahabharat** | `parva, section` | `36`, `121` |
+| Text | Format | Examples | Notes |
+|------|--------|----------|-------|
+| **Bhagavad Gita** | `chapter, verse` | `1`, `34`, `46` | 18 chapters, 700+ verses |
+| **Ramcharitmanas** | `kand, verse` | `1.1`, `3.20`, `6`, `18` | 7 Kands (chapters) |
+| **Mahabharat** | `parva, section` | `36`, `121` | 18 Parvas (books) |
+| **RigVeda** | `book, hymn, verse` | `1, 1, 1` | 10 Mandalas (books) |
+| **Atharvaveda** | `book, hymn, verse` | `1, 1, 1` | 20 Books |
+| **Samaveda** | `book, hymn, verse` | `1, 1, 1` | 1 Book (partial) |
+
+---
+
+## 📿 Vedas
+
+### Import Methods
+
+```javascript
+// ES6 Modules
+import { RigVeda, Atharvaveda, Samaveda, getAllRigVedaBooks, getRigVedaVerse } from 'divine-books';
+
+// CommonJS
+const { RigVeda, Atharvaveda, Samaveda, getAllRigVedaBooks, getRigVedaVerse } = require('divine-books');
+```
+
+### Usage Examples
+
+```javascript
+// RigVeda - Complete with all 10 Books (Mandalas)
+const allRigVedaBooks = RigVeda.all();
+console.log(`RigVeda has ${allRigVedaBooks.length} books`); // 10
+
+// Get specific book
+const book1 = RigVeda.book(1);
+console.log(`Book 1 has ${book1.hymns.length} hymns`);
+
+// Get specific hymn
+const hymn = RigVeda.hymn(1, 1); // Book 1, Hymn 1
+console.log(`Hymn has ${hymn.verses.length} verses`);
+
+// Get specific verse
+const verse = RigVeda.verse(1, 1, 1); // Book 1, Hymn 1, Verse 1
+console.log(verse.sanskrit);
+
+// Search across RigVeda
+const agneyaVerses = RigVeda.search('Agni');
+console.log(`Found ${agneyaVerses.length} verses mentioning Agni`);
+
+// Atharvaveda - Complete with all 20 Books
+const atharvaBooks = Atharvaveda.all();
+console.log(`Atharvaveda has ${atharvaBooks.length} books`); // 20
+
+// Samaveda - Partial (1 book available)
+const samaBooks = Samaveda.all();
+console.log(`Samaveda has ${samaBooks.length} books`); // 1
+```
+
+### Vedas Availability Status
+
+| Veda | Status | Books Available | Notes |
+|------|--------|-----------------|-------|
+| **RigVeda** | ✅ Complete | 10/10 Mandalas | Full Sanskrit text |
+| **Atharvaveda** | ✅ Complete | 20/20 Books | Full Sanskrit text |
+| **Samaveda** | 🟡 Partial | 1/? Books | Limited data available |
+| **Yajurveda** | ❌ Unavailable | 0 | Data not found/available |
+
+> **⚠️ Note**: Yajurveda is not included in this package due to unavailability of reliable digitized data sources. We are actively looking for authentic Yajurveda texts to include in future releases.
+
+### Data Structure
+
+```typescript
+interface RigVedaBook {
+  book_number: number;
+  title: string;
+  summary: string;
+  hymns: RigVedaHymn[];
+}
+
+interface RigVedaHymn {
+  hymn_number: number;
+  verses: RigVedaVerse[];
+}
+
+interface RigVedaVerse {
+  verse_number: number;
+  sanskrit: string;
+}
+
+// Similar structure for Atharvaveda and Samaveda
+```
+
+**Reference Format**: `Veda.verse(book, hymn, verse)` → Examples: `RigVeda.verse(1, 1, 1)`
 
 ---
 
@@ -397,8 +512,11 @@ searchWisdom('dharma');
 - [x] ✅ **Bhagavad Gita** - Complete with commentary
 - [x] ✅ **Ramcharitmanas** - All 7 Kands
 - [x] ✅ **Mahabharat** - All 18 Parvas
+- [x] ✅ **RigVeda** - Complete with all 10 Mandalas
+- [x] ✅ **Atharvaveda** - Complete with all 20 Books
+- [x] 🟡 **Samaveda** - Partial (1 book available)
+- [ ] ❌ **Yajurveda** - Data not available
 - [ ] 🔄 **Upanishads** - Major Upanishads collection
-- [ ] 🔄 **Vedas** - Rig, Sama, Yajur, Atharva
 - [ ] 🔄 **Audio Support** - Pronunciation guides
 - [ ] 🔄 **Cross-references** - Inter-text connections
 - [ ] 🔄 **Advanced Analytics** - Verse analysis tools
