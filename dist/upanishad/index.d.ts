@@ -1,0 +1,20 @@
+import { UpanishadText, UpanishadMantra, UpanishadModule } from '../type';
+declare function all(): UpanishadText[];
+declare function upanishad(name: string): UpanishadText | undefined;
+declare function mantra(upanishadName: string, mantraNumber: string): UpanishadMantra | undefined;
+declare function search(query: string): UpanishadMantra[];
+declare const Upanishads: UpanishadModule;
+export default Upanishads;
+export { all, upanishad, mantra, search };
+export declare const Aitareya: UpanishadText;
+export declare const Brihadaranyaka: UpanishadText;
+export declare const Isavasya: UpanishadText;
+export declare const Karika: UpanishadText;
+export declare const Katha: UpanishadText;
+export declare const Kena: UpanishadText;
+export declare const Mandukya: UpanishadText;
+export declare const Mundaka: UpanishadText;
+export declare const Prasna: UpanishadText;
+export declare const Svetashvatra: UpanishadText;
+export declare const Taittiriya: UpanishadText;
+//# sourceMappingURL=index.d.ts.map

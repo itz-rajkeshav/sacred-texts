@@ -19,6 +19,7 @@
 | 📿 **RigVeda** | Complete text with all 10 Mandalas in Sanskrit |
 | 📿 **Atharvaveda** | Complete text with all 20 Books in Sanskrit |
 | 📿 **Samaveda** | Partial text (1 book available) in Sanskrit |
+| 🕉️ **Upanishads** | 11 major Upanishads with clean Sanskrit text (no embedded references) |
 | 🌐 **Multi-language** | Sanskrit, Hindi, English, and Transliteration support |
 | 🔍 **Text Search** | Powerful search functionality across all verses |
 | 📝 **Commentary** | Detailed explanations for Bhagavad Gita verses |
@@ -42,10 +43,10 @@ npm install divine-books
 
 ```javascript
 // ES6 Modules (if your bundler supports it)
-import { BhagavadGita, Ramcharitmanas, Mahabharata, RigVeda, Atharvaveda } from 'divine-books';
+import { BhagavadGita, Ramcharitmanas, Mahabharata, RigVeda, Atharvaveda, Upanishads } from 'divine-books';
 
 // CommonJS (Node.js, most bundlers)
-const { BhagavadGita, Ramcharitmanas, Mahabharata, RigVeda, Atharvaveda } = require('divine-books');
+const { BhagavadGita, Ramcharitmanas, Mahabharata, RigVeda, Atharvaveda, Upanishads } = require('divine-books');
 
 // Get a verse from Bhagavad Gita
 const verse = BhagavadGita.verse(2, 47);
@@ -62,6 +63,10 @@ console.log(`Found ${results.length} references to Krishna`);
 // Get a verse from RigVeda
 const rigVerse = RigVeda.verse(1, 1, 1); // Book 1, Hymn 1, Verse 1
 console.log(rigVerse.sanskrit);
+
+// Get a mantra from Upanishads
+const isavasyaUpanishad = Upanishads.upanishad('isavasya');
+console.log(`${isavasyaUpanishad.title} has ${isavasyaUpanishad.mantras.length} mantras`);
 ```
 
 ---
@@ -285,6 +290,7 @@ const ramResults = Ramcharitmanas.search('भक्ति');
 const mahabharatResults = Mahabharata.search('dharma righteousness');
 const rigVedaResults = RigVeda.search('Agni');
 const atharvaResults = Atharvaveda.search('Om');
+const upanishadResults = Upanishads.search('ब्रह्म');
 
 // Character analysis
 const krishnaInGita = BhagavadGita.search('Krishna');
@@ -301,7 +307,8 @@ console.log(`Indra mentioned ${indraVerses.length} times in RigVeda`);
 // Thematic search across texts
 const dharmaTheme = [
   ...BhagavadGita.search('dharma'),
-  ...Mahabharata.search('dharma')
+  ...Mahabharata.search('dharma'),
+  ...Upanishads.search('धर्म')
 ];
 console.log(`Total dharma references: ${dharmaTheme.length}`);
 ```
@@ -323,7 +330,9 @@ import {
   RigVedaHymn,
   RigVedaVerse,
   AtharvavedaBook,
-  AtharvavedaVerse
+  AtharvavedaVerse,
+  UpanishadText,
+  UpanishadMantra
 } from 'divine-books';
 
 // CommonJS
@@ -335,7 +344,9 @@ const {
   MahabharataParva,
   MahabharataSection,
   RigVedaBook,
-  RigVedaVerse
+  RigVedaVerse,
+  UpanishadText,
+  UpanishadMantra
 } = require('divine-books');
 
 // Strongly typed usage
@@ -345,11 +356,14 @@ const kand: RamcharitmanasChapter | undefined = Ramcharitmanas.chapter(1);
 const parva: MahabharataParva | undefined = Mahabharata.parva(1);
 const rigBook: RigVedaBook | undefined = RigVeda.book(1);
 const rigVerse: RigVedaVerse | undefined = RigVeda.verse(1, 1, 1);
+const upanishad: UpanishadText | undefined = Upanishads.upanishad('isavasya');
+const mantra: UpanishadMantra | undefined = Upanishads.mantra('isavasya', '।।1.1.1।।');
 
 // Type-safe search results
 const searchResults: Verse[] = BhagavadGita.search('dharma');
 const mahabharatResults: MahabharataSection[] = Mahabharata.search('Krishna');
 const rigResults: RigVedaVerse[] = RigVeda.search('Agni');
+const upanishadResults: UpanishadMantra[] = Upanishads.search('आत्मा');
 ```
 
 ---
@@ -393,7 +407,8 @@ function searchWisdom(query) {
     ramayana: Ramcharitmanas.search(query),
     mahabharat: Mahabharata.search(query),
     rigveda: RigVeda.search(query),
-    atharvaveda: Atharvaveda.search(query)
+    atharvaveda: Atharvaveda.search(query),
+    upanishads: Upanishads.search(query)
   };
   
   console.log(`🔍 Search Results for "${query}":`);
@@ -402,6 +417,7 @@ function searchWisdom(query) {
   console.log(`🏛️ Mahabharat: ${results.mahabharat.length} matches`);
   console.log(`📿 RigVeda: ${results.rigveda.length} matches`);
   console.log(`📿 Atharvaveda: ${results.atharvaveda.length} matches`);
+  console.log(`🕉️ Upanishads: ${results.upanishads.length} matches`);
   
   return results;
 }
@@ -422,6 +438,7 @@ searchWisdom('Agni'); // Great for Vedic searches
 | **RigVeda** | `book, hymn, verse` | `1, 1, 1` | 10 Mandalas (books) |
 | **Atharvaveda** | `book, hymn, verse` | `1, 1, 1` | 20 Books |
 | **Samaveda** | `book, hymn, verse` | `1, 1, 1` | 1 Book (partial) |
+| **Upanishads** | `mantra_number` | `।।1.1.1।।`, `।।2.47।।` | 11 major Upanishads, 762+ mantras |
 
 ---
 
@@ -507,6 +524,173 @@ interface RigVedaVerse {
 
 ---
 
+## 🕉️ Upanishads
+
+### Import Methods
+
+```javascript
+// ES6 Modules
+import { 
+  Upanishads, 
+  getAllUpanishads, 
+  getUpanishad, 
+  getUpanishadMantra,
+  searchUpanishadMantras,
+  Isavasya,
+  Katha,
+  Mandukya
+} from 'divine-books';
+
+// CommonJS
+const { 
+  Upanishads, 
+  getAllUpanishads, 
+  getUpanishad, 
+  getUpanishadMantra,
+  searchUpanishadMantras,
+  Isavasya,
+  Katha,
+  Mandukya
+} = require('divine-books');
+```
+
+### Usage Examples
+
+```javascript
+// Get all 11 Upanishads
+const allUpanishads = Upanishads.all();
+console.log(`Found ${allUpanishads.length} Upanishads`); // 11
+
+// List all available Upanishads
+allUpanishads.forEach(upanishad => {
+  console.log(`${upanishad.title}: ${upanishad.mantras.length} mantras`);
+});
+
+// Get specific Upanishad by name
+const isavasya = Upanishads.upanishad('isavasya');
+const katha = Upanishads.upanishad('katha');
+const mandukya = Upanishads.upanishad('mandukya');
+
+console.log(`${isavasya.title} has ${isavasya.mantras.length} mantras`);
+
+// Access through direct exports
+console.log(`Direct access: ${Isavasya.title}`);
+console.log(`Katha Upanishad: ${Katha.mantras.length} mantras`);
+
+// Get specific mantra
+const firstMantra = isavasya.mantras[0];
+console.log(`Mantra ${firstMantra.mantra_number}: ${firstMantra.sanskrit}`);
+
+// Search across all Upanishads
+const omReferences = Upanishads.search('ॐ');
+const brahmanReferences = Upanishads.search('ब्रह्म');
+const atmanReferences = Upanishads.search('आत्मा');
+
+console.log(`Om (ॐ) mentioned ${omReferences.length} times`);
+console.log(`Brahman mentioned ${brahmanReferences.length} times`);
+console.log(`Atman mentioned ${atmanReferences.length} times`);
+
+// Upanishad-specific search
+const kathaWisdom = Katha.mantras.filter(mantra => 
+  mantra.sanskrit.includes('नचिकेत')
+);
+console.log(`Nachiketa mentioned ${kathaWisdom.length} times in Katha Upanishad`);
+```
+
+### Available Upanishads
+
+| Name | Title | Mantras | Key Themes |
+|------|-------|---------|------------|
+| **Aitareya** | Aitareya Upanishad | 33 | Creation, Consciousness |
+| **Brihadaranyaka** | Brihadaranyaka Upanishad | 104 | Ultimate Reality, Self |
+| **Isavasya** | Isavasya Upanishad | 18 | Renunciation, Divine Will |
+| **Karika** | Karika Upanishad | 216 | Mandukya Commentary |
+| **Katha** | Katha Upanishad | 71 | Death, Eternal Self, Nachiketa |
+| **Kena** | Kena Upanishad | 37 | Divine Power, Brahman |
+| **Mandukya** | Mandukya Upanishad | 12 | Om, States of Consciousness |
+| **Mundaka** | Mundaka Upanishad | 65 | Higher Knowledge, Two Birds |
+| **Prasna** | Prasna Upanishad | 73 | Six Questions, Prana |
+| **Svetashvatra** | Svetashvatra Upanishad | 113 | Divine Grace, Shiva |
+| **Taittiriya** | Taittiriya Upanishad | 20 | Five Sheaths, Bliss |
+
+### API Reference
+
+| Method | Description | Returns |
+|--------|-------------|---------|
+| `all()` | Get all Upanishads | `UpanishadText[]` |
+| `upanishad(name)` | Get Upanishad by name (flexible matching) | `UpanishadText \| undefined` |
+| `mantra(upanishadName, mantraNumber)` | Get specific mantra | `UpanishadMantra \| undefined` |
+| `search(query)` | Search across all mantras | `UpanishadMantra[]` |
+
+### Data Structure
+
+```typescript
+interface UpanishadText {
+  title: string;
+  mantras: UpanishadMantra[];
+}
+
+interface UpanishadMantra {
+  mantra_number: string;
+  sanskrit: string;
+  transliteration?: string;
+  english?: string;
+}
+```
+
+### Advanced Search Examples
+
+```javascript
+// Philosophy-focused searches
+const mayaRefs = Upanishads.search('माया');           // Illusion
+const mokshRefs = Upanishads.search('मोक्ष');          // Liberation  
+const tapasRefs = Upanishads.search('तपस्');          // Austerity
+const dhyanaRefs = Upanishads.search('ध्यान');        // Meditation
+
+// Theological concepts
+const ishvaraRefs = Upanishads.search('ईश्वर');       // God/Lord
+const purushaRefs = Upanishads.search('पुरुष');       // Cosmic Being
+const prakrtiRefs = Upanishads.search('प्रकृति');     // Nature
+
+// Practical wisdom search
+function findUpanishadicWisdom(topic) {
+  const results = Upanishads.search(topic);
+  console.log(`\n🕉️ Upanishadic wisdom on "${topic}":`);
+  
+  results.slice(0, 3).forEach((mantra, index) => {
+    console.log(`${index + 1}. Mantra ${mantra.mantra_number}`);
+    console.log(`   Sanskrit: ${mantra.sanskrit.substring(0, 100)}...`);
+  });
+  
+  return results;
+}
+
+findUpanishadicWisdom('आत्मा');  // Self/Soul
+findUpanishadicWisdom('सत्य');   // Truth
+findUpanishadicWisdom('शान्ति'); // Peace
+```
+
+**Reference Format**: Each mantra has a unique reference like `।।1.1.1।।` indicating chapter, section, and verse numbers.
+
+### Usage Examples
+
+```javascript
+// CommonJS usage
+const { Upanishads, Isavasya, Katha } = require('divine-books');
+
+// ES Module usage  
+import { Upanishads, Isavasya, Katha } from 'divine-books';
+
+// Clean Sanskrit text (no embedded mantra numbers)
+const firstMantra = Isavasya.mantras[0];
+console.log(firstMantra.mantra_number); // "।। 1.1.1 ।।"
+console.log(firstMantra.sanskrit);      // Clean Sanskrit text only
+```
+
+> **✨ Data Quality**: All mantras have been processed to remove redundant mantra numbers from the Sanskrit text, ensuring clean separation between content and metadata.
+
+---
+
 ## 🗺️ Roadmap
 
 - [x] ✅ **Bhagavad Gita** - Complete with commentary
@@ -514,9 +698,9 @@ interface RigVedaVerse {
 - [x] ✅ **Mahabharat** - All 18 Parvas
 - [x] ✅ **RigVeda** - Complete with all 10 Mandalas
 - [x] ✅ **Atharvaveda** - Complete with all 20 Books
+- [x] ✅ **Upanishads** - 11 major Upanishads with Sanskrit text
 - [x] 🟡 **Samaveda** - Partial (1 book available)
 - [ ] ❌ **Yajurveda** - Data not available
-- [ ] 🔄 **Upanishads** - Major Upanishads collection
 - [ ] 🔄 **Audio Support** - Pronunciation guides
 - [ ] 🔄 **Cross-references** - Inter-text connections
 - [ ] 🔄 **Advanced Analytics** - Verse analysis tools

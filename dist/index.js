@@ -17,7 +17,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
     return (mod && mod.__esModule) ? mod : { "default": mod };
 };
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.searchRigVedaVerses = exports.getRigVedaVerse = exports.getRigVedaHymn = exports.getRigVedaBook = exports.getAllRigVedaBooks = exports.Samaveda = exports.Atharvaveda = exports.RigVeda = exports.Ved = exports.searchMahabharataSections = exports.getMahabharataSectionByName = exports.getMahabharataSection = exports.getMahabharataParvaByName = exports.getMahabharataParva = exports.getAllMahabharataParvas = exports.Mahabharata = exports.searchRamcharitmanasVerses = exports.getRamcharitmanasVerse = exports.getRamcharitmanasChapter = exports.getAllRamcharitmanasChapters = exports.Ramcharitmanas = exports.searchBhagavadGitaVerses = exports.getBhagavadGitaVerse = exports.getBhagavadGitaChapter = exports.getAllBhagavadGitaChapters = exports.BhagavadGita = void 0;
+exports.Taittiriya = exports.Svetashvatra = exports.Prasna = exports.Mundaka = exports.Mandukya = exports.Kena = exports.Katha = exports.Karika = exports.Isavasya = exports.Brihadaranyaka = exports.Aitareya = exports.searchUpanishadMantras = exports.getUpanishadMantra = exports.getUpanishad = exports.getAllUpanishads = exports.Upanishads = exports.searchRigVedaVerses = exports.getRigVedaVerse = exports.getRigVedaHymn = exports.getRigVedaBook = exports.getAllRigVedaBooks = exports.Samaveda = exports.Atharvaveda = exports.RigVeda = exports.Ved = exports.searchMahabharataSections = exports.getMahabharataSectionByName = exports.getMahabharataSection = exports.getMahabharataParvaByName = exports.getMahabharataParva = exports.getAllMahabharataParvas = exports.Mahabharata = exports.searchRamcharitmanasVerses = exports.getRamcharitmanasVerse = exports.getRamcharitmanasChapter = exports.getAllRamcharitmanasChapters = exports.Ramcharitmanas = exports.searchBhagavadGitaVerses = exports.getBhagavadGitaVerse = exports.getBhagavadGitaChapter = exports.getAllBhagavadGitaChapters = exports.BhagavadGita = void 0;
 __exportStar(require("./type"), exports);
 var index_1 = require("./gita/index");
 Object.defineProperty(exports, "BhagavadGita", { enumerable: true, get: function () { return __importDefault(index_1).default; } });
@@ -49,4 +49,21 @@ Object.defineProperty(exports, "getRigVedaBook", { enumerable: true, get: functi
 Object.defineProperty(exports, "getRigVedaHymn", { enumerable: true, get: function () { return index_4.hymn; } });
 Object.defineProperty(exports, "getRigVedaVerse", { enumerable: true, get: function () { return index_4.verse; } });
 Object.defineProperty(exports, "searchRigVedaVerses", { enumerable: true, get: function () { return index_4.search; } });
+var index_5 = require("./upanishad/index");
+Object.defineProperty(exports, "Upanishads", { enumerable: true, get: function () { return __importDefault(index_5).default; } });
+Object.defineProperty(exports, "getAllUpanishads", { enumerable: true, get: function () { return index_5.all; } });
+Object.defineProperty(exports, "getUpanishad", { enumerable: true, get: function () { return index_5.upanishad; } });
+Object.defineProperty(exports, "getUpanishadMantra", { enumerable: true, get: function () { return index_5.mantra; } });
+Object.defineProperty(exports, "searchUpanishadMantras", { enumerable: true, get: function () { return index_5.search; } });
+Object.defineProperty(exports, "Aitareya", { enumerable: true, get: function () { return index_5.Aitareya; } });
+Object.defineProperty(exports, "Brihadaranyaka", { enumerable: true, get: function () { return index_5.Brihadaranyaka; } });
+Object.defineProperty(exports, "Isavasya", { enumerable: true, get: function () { return index_5.Isavasya; } });
+Object.defineProperty(exports, "Karika", { enumerable: true, get: function () { return index_5.Karika; } });
+Object.defineProperty(exports, "Katha", { enumerable: true, get: function () { return index_5.Katha; } });
+Object.defineProperty(exports, "Kena", { enumerable: true, get: function () { return index_5.Kena; } });
+Object.defineProperty(exports, "Mandukya", { enumerable: true, get: function () { return index_5.Mandukya; } });
+Object.defineProperty(exports, "Mundaka", { enumerable: true, get: function () { return index_5.Mundaka; } });
+Object.defineProperty(exports, "Prasna", { enumerable: true, get: function () { return index_5.Prasna; } });
+Object.defineProperty(exports, "Svetashvatra", { enumerable: true, get: function () { return index_5.Svetashvatra; } });
+Object.defineProperty(exports, "Taittiriya", { enumerable: true, get: function () { return index_5.Taittiriya; } });
 //# sourceMappingURL=index.js.map

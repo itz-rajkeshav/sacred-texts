@@ -37,3 +37,22 @@ export {
   verse as getRigVedaVerse,
   search as searchRigVedaVerses
 } from './ved/index';
+
+export {
+  default as Upanishads,
+  all as getAllUpanishads,
+  upanishad as getUpanishad,
+  mantra as getUpanishadMantra,
+  search as searchUpanishadMantras,
+  Aitareya,
+  Brihadaranyaka,
+  Isavasya,
+  Karika,
+  Katha,
+  Kena,
+  Mandukya,
+  Mundaka,
+  Prasna,
+  Svetashvatra,
+  Taittiriya
+} from './upanishad/index';

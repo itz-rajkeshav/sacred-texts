@@ -133,3 +133,23 @@ export interface Verse {
     verse(bookNum: number, hymnNum: number, verseNum: number): SamavedaVerse | undefined;
     search(query: string): SamavedaVerse[];
   }
+
+  // Upanishad interfaces
+  export interface UpanishadMantra {
+    mantra_number: string;
+    sanskrit: string;
+    transliteration?: string;
+    english?: string;
+  }
+
+  export interface UpanishadText {
+    title: string;
+    mantras: UpanishadMantra[];
+  }
+
+  export interface UpanishadModule {
+    all(): UpanishadText[];
+    upanishad(name: string): UpanishadText | undefined;
+    mantra(upanishadName: string, mantraNumber: string): UpanishadMantra | undefined;
+    search(query: string): UpanishadMantra[];
+  }
